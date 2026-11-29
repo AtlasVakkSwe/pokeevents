@@ -1,42 +1,6 @@
 {
-  "uppdaterad": "2026-11-28T13:22:54.279Z",
+  "uppdaterad": "2026-11-29T13:38:23.393Z",
   "events": [
-    {
-      "id": "pokemonspotlighthour2026-11-26",
-      "name": "Noibat Spotlight Hour",
-      "namn": "Rampljustimme: Noibat",
-      "typ": "pokemon-spotlight-hour",
-      "typRubrik": "Rampljustimme",
-      "link": "https://leekduck.com/events/pokemonspotlighthour2026-11-26/",
-      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-11-26T18:00:00.000",
-      "end": "2026-11-26T19:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Noibat dyker upp extra ofta. Kan vara shiny! ✨ Bonus: Dubbelt godis när du fångar.",
-      "pokemon": [
-        {
-          "namn": "Noibat",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_714_00.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": []
-    },
-    {
-      "id": "clefable-super-mega-raid-day-2026",
-      "name": "Clefable Super Mega Raid Day",
-      "namn": "Raiddag: Clefable",
-      "typ": "raid-day",
-      "typRubrik": "Raiddag",
-      "link": "https://leekduck.com/events/clefable-super-mega-raid-day-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/clefable-super-mega-raid-day-2026.jpg",
-      "start": "2026-11-28T14:00:00.000",
-      "end": "2026-11-28T17:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Raiddag! Extra många raider hela dagen.",
-      "pokemon": [],
-      "bonusar": []
-    },
     {
       "id": "twilight-wishes-2026",
       "name": "Twilight Wishes",
