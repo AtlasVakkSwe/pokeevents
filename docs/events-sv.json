@@ -1,145 +1,6 @@
 {
-  "uppdaterad": "2026-11-30T15:54:37.726Z",
+  "uppdaterad": "2026-12-01T22:55:52.179Z",
   "events": [
-    {
-      "id": "twilight-wishes-2026",
-      "name": "Twilight Wishes",
-      "namn": "Twilight Wishes",
-      "typ": "event",
-      "typRubrik": "Event",
-      "link": "https://leekduck.com/events/twilight-wishes-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/twilight-wishes-2026.jpg?v2",
-      "start": "2026-11-24T10:00:00.000",
-      "end": "2026-11-30T20:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Särskilda Pokémon dyker upp under eventet. Se listan.",
-      "pokemon": [
-        {
-          "namn": "Clefairy",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_035_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Jigglypuff",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_039_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Staryu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Chimecho",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_358_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Munna",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_517_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Elgyem",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_605_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Rockruff",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm744.icon.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": [],
-      "pokemonRubrik": "Finns att fånga:",
-      "raids": [
-        {
-          "namn": "Sun Crown Pikachu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_STIARA.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Moon Crown Pikachu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_MTIARA.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Day Scarf Espeon",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm196.fGOFEST_2024_SSCARF.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Night Scarf Umbreon",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm197.fGOFEST_2024_MSCARF.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Cresselia",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_488_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Darkrai",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_491_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Deoxys (Normal)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_11.png",
-          "shiny": true
-        },
-        {
-          "namn": "Deoxys (Defense)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_13.png",
-          "shiny": true
-        },
-        {
-          "namn": "Deoxys (Attack)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_12.png",
-          "shiny": true
-        },
-        {
-          "namn": "Deoxys (Speed)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_14.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mega Beedrill",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_015_51.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mega Houndoom",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_229_51.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mega Sableye",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_302_51.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mega Manectric",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_310_51.png",
-          "shiny": true
-        }
-      ]
-    },
-    {
-      "id": "max-mondays-2026-11-30",
-      "name": "Dynamax Cryogonal during Max Monday",
-      "namn": "Max-måndag: Cryogonal",
-      "typ": "max-mondays",
-      "typRubrik": "Max-måndag",
-      "link": "https://leekduck.com/events/max-mondays-2026-11-30/",
-      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "start": "2026-11-30T06:00:00.000",
-      "end": "2026-11-30T21:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Cryogonal i Max-strider hela dagen.",
-      "pokemon": [],
-      "bonusar": []
-    },
     {
       "id": "season-24-twilight-trails",
       "name": "Twilight Trails",
@@ -330,6 +191,26 @@
         {
           "namn": "Slakoth",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_287_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rowlet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm722.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Litten",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm725.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Popplio",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Sandygast",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
           "shiny": true
         },
         {
@@ -878,15 +759,15 @@
       "bonusar": []
     },
     {
-      "id": "raid-day-december-2026",
-      "name": "Raid Day",
-      "namn": "Raiddag",
+      "id": "clone-special-raid-day-2026",
+      "name": "Clone Special Raid Day",
+      "namn": "Raiddag: Clone Special",
       "typ": "raid-day",
       "typRubrik": "Raiddag",
-      "link": "https://leekduck.com/events/raid-day-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-      "start": "2026-12-19T14:00:00.000",
-      "end": "2026-12-19T17:00:00.000",
+      "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
+      "start": "2026-12-19T00:00:00.000",
+      "end": "2026-12-19T23:59:00.000",
       "region": "galler",
       "sammanfattning": "Raiddag! Extra många raider hela dagen.",
       "pokemon": [],

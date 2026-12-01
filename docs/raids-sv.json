@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-11-30T15:54:37.726Z",
+  "uppdaterad": "2026-12-01T22:55:52.179Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
@@ -35,23 +35,8 @@
       "rubrik": "Mega",
       "pokemon": [
         {
-          "namn": "Mega Beedrill",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm15.fMEGA.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mega Houndoom",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm229.fMEGA.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mega Sableye",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.fMEGA.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mega Manectric",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm310.fMEGA.icon.png",
+          "namn": "Mega Metagross",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
           "shiny": true
         }
       ]
@@ -60,13 +45,18 @@
       "rubrik": "3 stjärnor",
       "pokemon": [
         {
-          "namn": "Espeon wearing a sun scarf",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm196.fGOFEST_2024_SSCARF.icon.png",
+          "namn": "Clefable",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm36.icon.png",
           "shiny": true
         },
         {
-          "namn": "Umbreon wearing a moon scarf",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm197.fGOFEST_2024_MSCARF.icon.png",
+          "namn": "Drampa",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Wyrdeer",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm899.icon.png",
           "shiny": true
         },
         {
@@ -90,13 +80,23 @@
       "rubrik": "1 stjärna",
       "pokemon": [
         {
-          "namn": "Sun Crown Pikachu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_STIARA.icon.png",
+          "namn": "Staryu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm120.icon.png",
           "shiny": true
         },
         {
-          "namn": "Moon Crown Pikachu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm25.fGOFEST_2024_MTIARA.icon.png",
+          "namn": "Munna",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm517.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Gothita",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm574.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Komala",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
           "shiny": true
         },
         {
