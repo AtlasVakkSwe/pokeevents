@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-01T22:55:52.179Z",
+  "uppdaterad": "2026-12-03T04:03:55.910Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
@@ -25,8 +25,8 @@
           "shiny": true
         },
         {
-          "namn": "Shadow Tornadus (Incarnate)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm641.fINCARNATE.icon.png",
+          "namn": "Shadow Dialga",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm483.icon.png",
           "shiny": true
         }
       ]
@@ -45,33 +45,23 @@
       "rubrik": "3 stjärnor",
       "pokemon": [
         {
-          "namn": "Clefable",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm36.icon.png",
+          "namn": "Pyukumuku",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
           "shiny": true
         },
         {
-          "namn": "Drampa",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+          "namn": "Shadow Onix",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
           "shiny": true
         },
         {
-          "namn": "Wyrdeer",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm899.icon.png",
+          "namn": "Shadow Lapras",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm131.icon.png",
           "shiny": true
         },
         {
-          "namn": "Shadow Poliwhirl",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm61.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Shadow Piloswine",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm221.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Shadow Prinplup",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm394.icon.png",
+          "namn": "Shadow Stantler",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm234.icon.png",
           "shiny": true
         }
       ]
@@ -80,43 +70,38 @@
       "rubrik": "1 stjärna",
       "pokemon": [
         {
-          "namn": "Staryu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm120.icon.png",
+          "namn": "Alolan Diglett",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png",
           "shiny": true
         },
         {
-          "namn": "Munna",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm517.icon.png",
+          "namn": "Frillish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png",
           "shiny": true
         },
         {
-          "namn": "Gothita",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm574.icon.png",
+          "namn": "Frillish (Female)",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png",
           "shiny": true
         },
         {
-          "namn": "Komala",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+          "namn": "Sandygast",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
           "shiny": true
         },
         {
-          "namn": "Shadow Larvitar",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm246.icon.png",
+          "namn": "Shadow Dratini",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png",
           "shiny": true
         },
         {
-          "namn": "Shadow Mudkip",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm258.icon.png",
+          "namn": "Shadow Cacnea",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm331.icon.png",
           "shiny": true
         },
         {
-          "namn": "Shadow Makuhita",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm296.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Shadow Cranidos",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm408.icon.png",
+          "namn": "Shadow Inkay",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm686.icon.png",
           "shiny": true
         }
       ]
