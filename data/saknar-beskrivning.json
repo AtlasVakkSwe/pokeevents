@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-03T04:03:55.910Z",
+  "uppdaterad": "2026-12-04T05:25:01.118Z",
   "events": [
     {
       "name": "Gigantamax Inteleon Max Battle Day",
@@ -88,8 +88,20 @@
     {
       "name": "Pokémon GO Tour: Alola - Kaohsiung 2027",
       "typ": "pokemon-go-tour",
-      "start": "2027-02-18T16:00:00.000Z",
+      "start": "2027-02-19T01:00:00.000Z",
       "link": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/"
+    },
+    {
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "typ": "pokemon-go-tour",
+      "start": "2027-02-19T09:00:00.000Z",
+      "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/"
+    },
+    {
+      "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+      "typ": "pokemon-go-tour",
+      "start": "2027-02-19T17:00:00.000Z",
+      "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
     },
     {
       "name": "Choose Your Path: Daydream Destinations (February 16, 2027)",
@@ -98,15 +110,15 @@
       "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2027-02-16/"
     },
     {
-      "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
       "typ": "pokemon-go-tour",
-      "start": "2027-02-19T08:00:00.000Z",
-      "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/"
+      "start": "2027-02-20T02:00:00.000Z",
+      "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/"
     },
     {
       "name": "Pokémon GO Tour: Alola - Global 2027",
       "typ": "pokemon-go-tour",
-      "start": "2027-02-27T00:00:00.000",
+      "start": "2027-02-27T10:00:00.000",
       "link": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/"
     },
     {

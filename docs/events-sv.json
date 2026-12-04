@@ -1,99 +1,6 @@
 {
-  "uppdaterad": "2026-12-03T04:03:55.910Z",
+  "uppdaterad": "2026-12-04T05:25:01.118Z",
   "events": [
-    {
-      "id": "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026",
-      "name": "Shadow Tornadus (Incarnate Forme) in Shadow Raids",
-      "namn": "Shadow Tornadus i Shadow-raider",
-      "typ": "raid-battles",
-      "typRubrik": "Raider",
-      "link": "https://leekduck.com/events/shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/tornadus.jpg",
-      "start": "2026-11-16T06:00:00.000",
-      "end": "2026-12-01T22:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Tornadus (Incarnate) finns i raid.",
-      "pokemon": [
-        {
-          "namn": "Tornadus (Incarnate)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_641_11.png",
-          "shiny": false
-        }
-      ],
-      "bonusar": []
-    },
-    {
-      "id": "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026",
-      "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) in 5-star Raid Battles",
-      "namn": "Deoxys i 5-stjärniga raider",
-      "typ": "raid-battles",
-      "typRubrik": "Raider",
-      "link": "https://leekduck.com/events/deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/deoxys-all-formes.jpg",
-      "start": "2026-11-25T06:00:00.000",
-      "end": "2026-12-01T22:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Deoxys (Normal), Deoxys (Defense), Deoxys (Attack), Deoxys (Speed) finns i raid. Kan vara shiny! ✨",
-      "pokemon": [
-        {
-          "namn": "Deoxys (Normal)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_11.png",
-          "shiny": true
-        },
-        {
-          "namn": "Deoxys (Defense)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_13.png",
-          "shiny": true
-        },
-        {
-          "namn": "Deoxys (Attack)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_12.png",
-          "shiny": true
-        },
-        {
-          "namn": "Deoxys (Speed)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_386_14.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": []
-    },
-    {
-      "id": "mega-metagross-in-mega-raids-november-2026",
-      "name": "Mega Metagross in Mega Raids",
-      "namn": "Mega Metagross i Mega-raider",
-      "typ": "raid-battles",
-      "typRubrik": "Raider",
-      "link": "https://leekduck.com/events/mega-metagross-in-mega-raids-november-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-      "start": "2026-11-25T06:00:00.000",
-      "end": "2026-12-01T22:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Mega Metagross finns i raid. Kan vara shiny! ✨",
-      "pokemon": [
-        {
-          "namn": "Mega Metagross",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm376.fMEGA.icon.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": []
-    },
-    {
-      "id": "raidhour20261202",
-      "name": "Regidrago Raid Hour",
-      "namn": "Raidtimme: Regidrago",
-      "typ": "raid-hour",
-      "typRubrik": "Raidtimme",
-      "link": "https://leekduck.com/events/raidhour20261202/",
-      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-      "start": "2026-12-02T18:00:00.000",
-      "end": "2026-12-02T19:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Raidtimme! Extra många raider i en timme.",
-      "pokemon": [],
-      "bonusar": []
-    },
     {
       "id": "pokemonspotlighthour2026-12-03",
       "name": "Wimpod Spotlight Hour",
@@ -888,13 +795,77 @@
       "typ": "event",
       "typRubrik": "Event",
       "link": "https://leekduck.com/events/winter-holiday-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-holiday-2026.jpg",
       "start": "2026-12-22T10:00:00.000",
       "end": "2026-12-28T20:00:00.000",
       "region": "galler",
-      "sammanfattning": null,
-      "pokemon": [],
-      "bonusar": []
+      "sammanfattning": "Särskilda Pokémon dyker upp under eventet. Se listan.",
+      "pokemon": [
+        {
+          "namn": "Holiday Delibird",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm225.fWINTER_2020.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Vanillite",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Cryogonal",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_615_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Winter Attire Tangela",
+          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Winter Attire Paldean Wooper",
+          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:",
+      "raids": [
+        {
+          "namn": "Holiday Attire Dedenne",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm702.cWINTER_2024.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Holiday Wooloo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm831.cHOLIDAY_2024.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rolycoly",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm837.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Winter Attire Sudowoodo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm185.fWINTER_2025.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Winter Attire Tangrowth",
+          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Winter Attire Charjabug",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm737.fWINTER_2025.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Winter Attire Clodsire",
+          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
+          "shiny": true
+        }
+      ]
     },
     {
       "id": "max-mondays-2026-12-28",
@@ -1389,13 +1360,715 @@
       "typ": "pokemon-go-tour",
       "typRubrik": "GO Tour",
       "link": "https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-      "start": "2027-02-18T16:00:00.000Z",
-      "end": "2027-02-21T15:59:59.000Z",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-kaohsiung-2027.jpg",
+      "start": "2027-02-19T01:00:00.000Z",
+      "end": "2027-02-21T09:00:00.000Z",
       "region": "osakert",
       "sammanfattning": null,
-      "pokemon": [],
-      "bonusar": []
+      "pokemon": [
+        {
+          "namn": "Alolan Rattata",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Grimer",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Marowak",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rowlet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Litten",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Popplio",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikipek",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Yungoos",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Crabrawler",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Stufful",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Passimian",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Komala",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Geodude",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rockruff",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mareanie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Dewpider",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Fomantis",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Wimpod",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Bruxish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Raichu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Sandshrew",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Vulpix",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Meowth",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Grubbin",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Sandygast",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Togedemaru",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mimikyu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png",
+          "shiny": false
+        },
+        {
+          "namn": "Alolan Diglett",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Exeggutor",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Cutiefly",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mudbray",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Morelull",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Bounsweet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Oranguru",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Jangmo-o",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Drampa",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Dhelmise",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Elio's cap",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Selene's beanie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Elio's hat",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Selene's hat",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown A",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown L",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown M",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_23.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown N",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_24.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown O",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_25.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown S",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_29.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown U",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:",
+      "raids": [
+        {
+          "namn": "Pyukumuku",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Type: Null",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_772_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Solgaleo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Lunala",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png",
+          "shiny": true
+        }
+      ]
+    },
+    {
+      "id": "ultra-night-pokemon-go-tour-alola-kaohsiung-2027",
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "namn": "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027",
+      "typ": "pokemon-go-tour",
+      "typRubrik": "GO Tour",
+      "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-night-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1",
+      "start": "2027-02-19T09:00:00.000Z",
+      "end": "2027-02-21T11:00:00.000Z",
+      "region": "osakert",
+      "sammanfattning": null,
+      "pokemon": [
+        {
+          "namn": "Alolan Rattata",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Clefairy",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Oddish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Spinarak",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Misdreavus",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Teddiursa",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Surskit",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Lunatone",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Elgyem",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Vullaby",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rockruff",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Morelull",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Greavard",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Umbreon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_197_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown A",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown L",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown R",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_28.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown T",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_30.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown U",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:",
+      "raids": [
+        {
+          "namn": "Nihilego",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Buzzwole",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pheromosa",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Xurkitree",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Celesteela",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Kartana",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Guzzlord",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Stakataka",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Blacephalon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm806.icon.png",
+          "shiny": true
+        }
+      ]
+    },
+    {
+      "id": "pokemon-go-tour-alola-los-angeles-2027",
+      "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
+      "namn": "Pokémon GO Tour: Alola - Los Angeles 2027",
+      "typ": "pokemon-go-tour",
+      "typRubrik": "GO Tour",
+      "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alola-los-angeles-2027.jpg",
+      "start": "2027-02-19T17:00:00.000Z",
+      "end": "2027-02-22T01:00:00.000Z",
+      "region": "galler-inte",
+      "sammanfattning": null,
+      "pokemon": [
+        {
+          "namn": "Alolan Rattata",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Grimer",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Marowak",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rowlet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Litten",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Popplio",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikipek",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Yungoos",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Crabrawler",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Stufful",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Passimian",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Komala",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Geodude",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rockruff",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mareanie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Dewpider",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Fomantis",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Wimpod",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Bruxish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Raichu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Sandshrew",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Vulpix",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Meowth",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Grubbin",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Sandygast",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Togedemaru",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mimikyu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png",
+          "shiny": false
+        },
+        {
+          "namn": "Alolan Diglett",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Exeggutor",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Cutiefly",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mudbray",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Morelull",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Bounsweet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Oranguru",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Jangmo-o",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Drampa",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm780.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Dhelmise",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm781.icon.png?v2",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Elio's cap",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Selene's beanie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Elio's hat",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Selene's hat",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown A",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown L",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown M",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_23.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown N",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_24.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown O",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_25.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown S",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_29.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown U",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:",
+      "raids": [
+        {
+          "namn": "Pyukumuku",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Type: Null",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_772_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Solgaleo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Lunala",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png",
+          "shiny": true
+        }
+      ]
     },
     {
       "id": "choose-your-path-daydream-destinations-2027-02-16",
@@ -1413,19 +2086,163 @@
       "bonusar": []
     },
     {
-      "id": "pokemon-go-tour-alola-los-angeles-2027",
-      "name": "Pokémon GO Tour: Alola - Los Angeles 2027",
-      "namn": "Pokémon GO Tour: Alola - Los Angeles 2027",
+      "id": "ultra-night-pokemon-go-tour-alola-los-angeles-2027",
+      "name": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
+      "namn": "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027",
       "typ": "pokemon-go-tour",
       "typRubrik": "GO Tour",
-      "link": "https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-      "start": "2027-02-19T08:00:00.000Z",
-      "end": "2027-02-22T07:59:59.000Z",
+      "link": "https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-night-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1",
+      "start": "2027-02-20T02:00:00.000Z",
+      "end": "2027-02-22T04:00:00.000Z",
       "region": "galler-inte",
       "sammanfattning": null,
-      "pokemon": [],
-      "bonusar": []
+      "pokemon": [
+        {
+          "namn": "Alolan Rattata",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Clefairy",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_035_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Oddish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_043_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Spinarak",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_167_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Misdreavus",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_200_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Teddiursa",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_216_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Surskit",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_283_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Lunatone",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_337_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Elgyem",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_605_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Vullaby",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_629_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rockruff",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Morelull",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Greavard",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm971.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Umbreon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_197_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown A",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown L",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown R",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_28.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown T",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_30.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown U",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:",
+      "raids": [
+        {
+          "namn": "Nihilego",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm793.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Buzzwole",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm794.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pheromosa",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm795.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Xurkitree",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm796.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Celesteela",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm797.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Kartana",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm798.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Guzzlord",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm799.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Stakataka",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm805.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Blacephalon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm806.icon.png",
+          "shiny": true
+        }
+      ]
     },
     {
       "id": "gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-great-league-edition_2027-go-euic-cup",
@@ -1449,13 +2266,302 @@
       "typ": "pokemon-go-tour",
       "typRubrik": "GO Tour",
       "link": "https://leekduck.com/events/pokemon-go-tour-alola-global-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
-      "start": "2027-02-27T00:00:00.000",
-      "end": "2027-02-28T23:59:59.000",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-global-2027.jpg",
+      "start": "2027-02-27T10:00:00.000",
+      "end": "2027-02-28T18:00:00.000",
       "region": "galler",
       "sammanfattning": null,
-      "pokemon": [],
-      "bonusar": []
+      "pokemon": [
+        {
+          "namn": "Alolan Rattata",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_019_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Grimer",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_088_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Marowak",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_105_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rowlet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm722.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Litten",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Popplio",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm728.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikipek",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm731.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Yungoos",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm734.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Crabrawler",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm739.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Stufful",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm759.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Passimian",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm766.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Komala",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm775.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Geodude",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_074_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rockruff",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm744.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mareanie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Dewpider",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Fomantis",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm753.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Wimpod",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Bruxish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm779.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Raichu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Sandshrew",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_027_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Vulpix",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Meowth",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_052_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Grubbin",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm736.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Sandygast",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Togedemaru",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm777.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mimikyu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm778.fDISGUISED.icon.png",
+          "shiny": false
+        },
+        {
+          "namn": "Alolan Diglett",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_050_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Alolan Exeggutor",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_103_61.png",
+          "shiny": true
+        },
+        {
+          "namn": "Cutiefly",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm742.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mudbray",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm749.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Morelull",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm755.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Bounsweet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm761.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Oranguru",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm765.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Jangmo-o",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm782.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Koko",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Lele",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Bulu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Fini",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown A",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_11.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown L",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_22.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown M",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_23.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown N",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_24.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown O",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_25.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown S",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_29.png",
+          "shiny": true
+        },
+        {
+          "namn": "Unown U",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_201_31.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:",
+      "raids": [
+        {
+          "namn": "Pikachu wearing Elio's cap",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_cap_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Selene's beanie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_beanie_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Elio's hat",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_elio_hat_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pikachu wearing Selene's hat",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_025_tour2027_selene_hat_temp.png",
+          "shiny": true
+        },
+        {
+          "namn": "Type: Null",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_772_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Koko",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm785.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Lele",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm786.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Bulu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm787.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tapu Fini",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm788.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Lunala",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm792.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Solgaleo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm791.icon.png",
+          "shiny": true
+        }
+      ]
     },
     {
       "id": "season-25-daydream-destinations",
