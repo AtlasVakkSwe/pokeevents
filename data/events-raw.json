@@ -1,35 +1,6 @@
 {
-  "hamtad": "2026-12-04T05:25:01.118Z",
+  "hamtad": "2026-12-05T13:34:47.815Z",
   "events": [
-    {
-      "eventID": "pokemonspotlighthour2026-12-03",
-      "name": "Wimpod Spotlight Hour",
-      "eventType": "pokemon-spotlight-hour",
-      "heading": "Pokémon Spotlight Hour",
-      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-03/",
-      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-12-03T18:00:00.000",
-      "end": "2026-12-03T19:00:00.000",
-      "extraData": {
-        "spotlight": {
-          "name": "Wimpod",
-          "canBeShiny": true,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
-          "bonus": "2× Transfer Candy",
-          "list": [
-            {
-              "name": "Wimpod",
-              "canBeShiny": true,
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
     {
       "eventID": "gigantamax-inteleon-max-battle-day-2026",
       "name": "Gigantamax Inteleon Max Battle Day",
@@ -896,12 +867,12 @@
       }
     },
     {
-      "eventID": "hatch-day-december-2026",
-      "name": "Hatch Day",
+      "eventID": "chingling-hatch-day-2026",
+      "name": "Chingling Hatch Day",
       "eventType": "event",
       "heading": "Event",
-      "link": "https://leekduck.com/events/hatch-day-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "link": "https://leekduck.com/events/chingling-hatch-day-2026/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-26-chingling-hatch-day-2026/chingling-hatch-day-2026.jpg",
       "start": "2026-12-26T11:00:00.000",
       "end": "2026-12-26T17:00:00.000",
       "extraData": {
