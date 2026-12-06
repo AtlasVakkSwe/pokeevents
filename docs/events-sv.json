@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-05T13:34:47.815Z",
+  "uppdaterad": "2026-12-06T13:47:13.869Z",
   "events": [
     {
       "id": "gigantamax-inteleon-max-battle-day-2026",
@@ -87,6 +87,11 @@
         {
           "namn": "Shroomish",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_285_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Cherubi",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm420.icon.png",
           "shiny": true
         },
         {
