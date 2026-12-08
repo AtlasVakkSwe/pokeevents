@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-07T15:54:27.913Z",
+  "uppdaterad": "2026-12-08T15:44:38.701Z",
   "events": [
     {
       "id": "tropical-paradise-2026",
@@ -194,8 +194,8 @@
     },
     {
       "id": "raidhour20261209",
-      "name": "Unannounced Raid Hour",
-      "namn": "Raidtimme: Unannounced",
+      "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
+      "namn": "Raidtimme: Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki och Regidrago",
       "typ": "raid-hour",
       "typRubrik": "Raidtimme",
       "link": "https://leekduck.com/events/raidhour20261209/",
@@ -344,13 +344,53 @@
           "shiny": true
         },
         {
+          "namn": "Porygon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mudkip",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Bagon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
+          "shiny": true
+        },
+        {
           "namn": "Starly",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
           "shiny": true
         },
         {
+          "namn": "Cottonee",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Wimpod",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
+          "shiny": true
+        },
+        {
           "namn": "Grookey",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Flamigo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Grumpig",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Flygon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
           "shiny": true
         },
         {
@@ -986,7 +1026,7 @@
       "typ": "event",
       "typRubrik": "Event",
       "link": "https://leekduck.com/events/new-years-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-29-new-years-2027/new-years-2027.jpg",
       "start": "2026-12-29T10:00:00.000",
       "end": "2027-01-04T20:00:00.000",
       "region": "galler",
