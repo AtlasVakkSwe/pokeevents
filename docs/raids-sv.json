@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-09T18:09:45.709Z",
+  "uppdaterad": "2026-12-10T19:57:11.423Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
@@ -30,8 +30,18 @@
       "rubrik": "3 stjärnor",
       "pokemon": [
         {
-          "namn": "Pyukumuku",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm771.icon.png",
+          "namn": "Raichu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Garchomp",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Rillaboom",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
           "shiny": true
         },
         {
@@ -55,23 +65,18 @@
       "rubrik": "1 stjärna",
       "pokemon": [
         {
-          "namn": "Alolan Diglett",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm50.fALOLA.icon.png",
+          "namn": "Bagon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png",
           "shiny": true
         },
         {
-          "namn": "Frillish",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.icon.png",
+          "namn": "Litten",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
           "shiny": true
         },
         {
-          "namn": "Frillish (Female)",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm592.fFEMALE.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Sandygast",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm769.icon.png",
+          "namn": "Frigibax",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
           "shiny": true
         },
         {

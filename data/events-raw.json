@@ -1,54 +1,6 @@
 {
-  "hamtad": "2026-12-09T18:09:45.709Z",
+  "hamtad": "2026-12-10T19:57:11.423Z",
   "events": [
-    {
-      "eventID": "tropical-paradise-2026",
-      "name": "Tropical Paradise",
-      "eventType": "event",
-      "heading": "Event",
-      "link": "https://leekduck.com/events/tropical-paradise-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/tropical-paradise-2026.jpg",
-      "start": "2026-12-01T10:00:00.000",
-      "end": "2026-12-07T20:00:00.000",
-      "extraData": {
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "max-mondays-2026-12-07",
-      "name": "Dynamax Deino during Max Monday",
-      "eventType": "max-mondays",
-      "heading": "Max Mondays",
-      "link": "https://leekduck.com/events/max-mondays-2026-12-07/",
-      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "start": "2026-12-07T06:00:00.000",
-      "end": "2026-12-07T21:00:00.000",
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1",
-      "name": "Great League: Mega Edition, Ultra League: Mega Edition, and Master League: Mega Edition | Daydream Destinations",
-      "eventType": "go-battle-league",
-      "heading": "GO Battle League",
-      "link": "https://leekduck.com/events/gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-edition_master-league-mega-edition-split-1/",
-      "image": "https://cdn.leekduck.com/assets/img/events/gobattle-greatleague-key.jpg",
-      "start": "2026-12-01T21:00:00.000Z",
-      "end": "2026-12-08T21:00:00.000Z",
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
     {
       "eventID": "mega-slowbro-in-mega-raids-december-2026",
       "name": "Mega Slowbro in Mega Raids",
