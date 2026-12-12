@@ -1,9 +1,44 @@
 {
-  "uppdaterad": "2026-12-11T21:09:40.656Z",
+  "uppdaterad": "2026-12-12T19:54:37.609Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
       "pokemon": [
+        {
+          "namn": "Latias",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Latios",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Heatran",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm485.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Cobalion",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm638.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Terrakion",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm639.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Virizion",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm640.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Regieleki",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
+          "shiny": true
+        },
         {
           "namn": "Regidrago",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
@@ -20,8 +55,8 @@
       "rubrik": "Mega",
       "pokemon": [
         {
-          "namn": "Mega Slowbro",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm80.fMEGA.icon.png",
+          "namn": "Mega Gengar",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm94.fMEGA.icon.png",
           "shiny": true
         }
       ]

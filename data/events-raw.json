@@ -1,117 +1,6 @@
 {
-  "hamtad": "2026-12-11T21:09:40.656Z",
+  "hamtad": "2026-12-12T19:54:37.609Z",
   "events": [
-    {
-      "eventID": "mega-slowbro-in-mega-raids-december-2026",
-      "name": "Mega Slowbro in Mega Raids",
-      "eventType": "raid-battles",
-      "heading": "Raid Battles",
-      "link": "https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-      "start": "2026-12-02T06:00:00.000",
-      "end": "2026-12-08T22:00:00.000",
-      "extraData": {
-        "raidbattles": {
-          "bosses": [
-            {
-              "name": "Mega Slowbro",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51.png",
-              "canBeShiny": true
-            }
-          ],
-          "shinies": [
-            {
-              "name": "Slowbro",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_00_shiny.png"
-            },
-            {
-              "name": "Mega Slowbro",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_080_51_shiny.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "regidrago-in-5-star-raid-battles-december-2026",
-      "name": "Regidrago in 5-star Raid Battles",
-      "eventType": "raid-battles",
-      "heading": "Raid Battles",
-      "link": "https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/regidrago.jpg",
-      "start": "2026-12-02T06:00:00.000",
-      "end": "2026-12-08T22:00:00.000",
-      "extraData": {
-        "raidbattles": {
-          "bosses": [
-            {
-              "name": "Regidrago",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-              "canBeShiny": true
-            }
-          ],
-          "shinies": [
-            {
-              "name": "Regidrago",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.s.icon.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "raidhour20261209",
-      "name": "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour",
-      "eventType": "raid-hour",
-      "heading": "Raid Hour",
-      "link": "https://leekduck.com/events/raidhour20261209/",
-      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-      "start": "2026-12-09T18:00:00.000",
-      "end": "2026-12-09T19:00:00.000",
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "pokemonspotlighthour2026-12-10",
-      "name": "Starly Spotlight Hour",
-      "eventType": "pokemon-spotlight-hour",
-      "heading": "Pokémon Spotlight Hour",
-      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-10/",
-      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-12-10T18:00:00.000",
-      "end": "2026-12-10T19:00:00.000",
-      "extraData": {
-        "spotlight": {
-          "name": "Starly",
-          "canBeShiny": true,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-          "bonus": "2× Catch Stardust",
-          "list": [
-            {
-              "name": "Starly",
-              "canBeShiny": true,
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
     {
       "eventID": "december-communityday2026",
       "name": "December Community Day 2026",
@@ -381,7 +270,200 @@
               "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_635_00_shiny.png"
             }
           ],
-          "specialresearch": []
+          "specialresearch": [
+            {
+              "name": "December Community Day 2026 (1/4)",
+              "step": 1,
+              "tasks": [
+                {
+                  "text": "Catch 15 Pokémon",
+                  "reward": {
+                    "text": "Grookey",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm810.icon.png"
+                  }
+                },
+                {
+                  "text": "Make 10 Nice Throws",
+                  "reward": {
+                    "text": "Vulpix",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_037_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 30 Pokémon",
+                  "reward": {
+                    "text": "Alolan Vulpix",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_037_61.png"
+                  }
+                },
+                {
+                  "text": "Make 20 Nice Throws",
+                  "reward": {
+                    "text": "Scorbunny",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm813.icon.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Piplup",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_393_00.png"
+                },
+                {
+                  "text": "×2",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Incense.png"
+                },
+                {
+                  "text": "×2026",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+                }
+              ]
+            },
+            {
+              "name": "December Community Day 2026 (2/4)",
+              "step": 2,
+              "tasks": [
+                {
+                  "text": "Catch 15 Pokémon",
+                  "reward": {
+                    "text": "Tinkatink",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm957.icon.png"
+                  }
+                },
+                {
+                  "text": "Make 10 Nice Throws",
+                  "reward": {
+                    "text": "Lechonk",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm915.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 30 Pokémon",
+                  "reward": {
+                    "text": "Frigibax",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm996.icon.png"
+                  }
+                },
+                {
+                  "text": "Make 20 Nice Throws",
+                  "reward": {
+                    "text": "Sobble",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm816.icon.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Deino",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_633_00.png"
+                },
+                {
+                  "text": "×2",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Star%20Piece.png"
+                },
+                {
+                  "text": "2026 XP",
+                  "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
+                }
+              ]
+            },
+            {
+              "name": "December Community Day 2026 (3/4)",
+              "step": 3,
+              "tasks": [
+                {
+                  "text": "Catch 15 Pokémon",
+                  "reward": {
+                    "text": "Nickit",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm827.icon.png"
+                  }
+                },
+                {
+                  "text": "Make 10 Nice Throws",
+                  "reward": {
+                    "text": "Zorua",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm570.icon.png"
+                  }
+                },
+                {
+                  "text": "Catch 30 Pokémon",
+                  "reward": {
+                    "text": "Pawniard",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_624_00.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Gible",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_443_00.png"
+                },
+                {
+                  "text": "×2",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Lucky%20Egg.png"
+                },
+                {
+                  "text": "×2026",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+                }
+              ]
+            },
+            {
+              "name": "December Community Day 2026 (4/4)",
+              "step": 4,
+              "tasks": [
+                {
+                  "text": "Claim Reward!",
+                  "reward": {
+                    "text": "Rocket Radar ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png"
+                  }
+                },
+                {
+                  "text": "Claim Reward!",
+                  "reward": {
+                    "text": "Silver Pinap Berry ×3",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png"
+                  }
+                },
+                {
+                  "text": "Claim Reward!",
+                  "reward": {
+                    "text": "Poffin ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Poffin.png"
+                  }
+                },
+                {
+                  "text": "Claim Reward!",
+                  "reward": {
+                    "text": "Incubator ×2",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Incubator.png"
+                  }
+                },
+                {
+                  "text": "Claim Reward!",
+                  "reward": {
+                    "text": "Rare Candy ×3",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "×1",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Elite%20Charged%20TM.png"
+                },
+                {
+                  "text": "×1",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Elite%20Fast%20TM.png"
+                },
+                {
+                  "text": "2026 XP",
+                  "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
+                }
+              ]
+            }
+          ]
         },
         "generic": {
           "hasSpawns": true,
