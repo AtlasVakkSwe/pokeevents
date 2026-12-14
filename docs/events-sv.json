@@ -1,103 +1,6 @@
 {
-  "uppdaterad": "2026-12-13T19:19:39.386Z",
+  "uppdaterad": "2026-12-14T21:20:00.107Z",
   "events": [
-    {
-      "id": "december-communityday2026",
-      "name": "December Community Day 2026",
-      "namn": "December Community Day 2026",
-      "typ": "community-day",
-      "typRubrik": "Community Day",
-      "link": "https://leekduck.com/events/december-communityday2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
-      "start": "2026-12-12T14:00:00.000",
-      "end": "2026-12-13T17:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Community Day med Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk, Tinkatink, Piplup, Zorua, Pawniard, Sobble, Nickit, Frigibax, Gible, Deino! Extra många dyker upp och det finns bonusar hela tiden.",
-      "pokemon": [
-        {
-          "namn": "Vulpix",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png",
-          "shiny": false
-        },
-        {
-          "namn": "Alolan Vulpix",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
-          "shiny": false
-        },
-        {
-          "namn": "Grookey",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Scorbunny",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Lechonk",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Tinkatink",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Piplup",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png",
-          "shiny": false
-        },
-        {
-          "namn": "Zorua",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Pawniard",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png",
-          "shiny": false
-        },
-        {
-          "namn": "Sobble",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Nickit",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Frigibax",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-          "shiny": false
-        },
-        {
-          "namn": "Gible",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-          "shiny": false
-        },
-        {
-          "namn": "Deino",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png",
-          "shiny": false
-        }
-      ],
-      "bonusar": [
-        "Extra många Pokémon dyker upp",
-        "2x XP for catching Pokémon",
-        "2x Stardust for catching Pokémon",
-        "1/2 Hatch Distance when Eggs are placed into Incubators during the event period",
-        "Dubbelt godis när du fångar",
-        "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-        "Rökelse räcker i 3 timmar",
-        "Lockmoduler räcker i 1 timme",
-        "Up to two Special Trades can be made per day",
-        "Byten kostar hälften så mycket stjärnstoft"
-      ]
-    },
     {
       "id": "pokemon-champions-celebration-event-2026",
       "name": "Pokémon Champions Celebration Event 2026",
@@ -779,18 +682,29 @@
     },
     {
       "id": "january-communitydayclassic2027",
-      "name": "January Community Day Classic",
-      "namn": "January Community Day Classic",
+      "name": "Treecko Community Day Classic",
+      "namn": "Treecko Community Day Classic",
       "typ": "community-day",
       "typRubrik": "Community Day",
       "link": "https://leekduck.com/events/january-communitydayclassic2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000",
       "region": "galler",
-      "sammanfattning": "Community Day! Extra många dyker upp och det finns bonusar hela tiden.",
-      "pokemon": [],
-      "bonusar": []
+      "sammanfattning": "Community Day med Treecko! Extra många dyker upp och det finns bonusar hela tiden.",
+      "pokemon": [
+        {
+          "namn": "Treecko",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+          "shiny": false
+        }
+      ],
+      "bonusar": [
+        "Extra många Pokémon dyker upp",
+        "Trippel XP när du fångar",
+        "Rökelse räcker i 3 timmar",
+        "Lockmoduler räcker i 1 timme"
+      ]
     },
     {
       "id": "new-years-2027",

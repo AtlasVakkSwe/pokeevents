@@ -1,476 +1,6 @@
 {
-  "hamtad": "2026-12-13T19:19:39.386Z",
+  "hamtad": "2026-12-14T21:20:00.107Z",
   "events": [
-    {
-      "eventID": "december-communityday2026",
-      "name": "December Community Day 2026",
-      "eventType": "community-day",
-      "heading": "Community Day",
-      "link": "https://leekduck.com/events/december-communityday2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-12-december-communityday2026/december-2026-community-day.jpg",
-      "start": "2026-12-12T14:00:00.000",
-      "end": "2026-12-13T17:00:00.000",
-      "extraData": {
-        "communityday": {
-          "spawns": [
-            {
-              "name": "Vulpix",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png"
-            },
-            {
-              "name": "Alolan Vulpix",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png"
-            },
-            {
-              "name": "Grookey",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png"
-            },
-            {
-              "name": "Scorbunny",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png"
-            },
-            {
-              "name": "Lechonk",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png"
-            },
-            {
-              "name": "Tinkatink",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png"
-            },
-            {
-              "name": "Piplup",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png"
-            },
-            {
-              "name": "Zorua",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png"
-            },
-            {
-              "name": "Pawniard",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png"
-            },
-            {
-              "name": "Sobble",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png"
-            },
-            {
-              "name": "Nickit",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png"
-            },
-            {
-              "name": "Frigibax",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png"
-            },
-            {
-              "name": "Gible",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png"
-            },
-            {
-              "name": "Deino",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png"
-            }
-          ],
-          "bonuses": [
-            {
-              "text": "Increased Spawns",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png"
-            },
-            {
-              "text": "2x XP for catching Pokémon",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png"
-            },
-            {
-              "text": "2x Stardust for catching Pokémon",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png"
-            },
-            {
-              "text": "1/2 Hatch Distance when Eggs are placed into Incubators during the event period",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/eggdistance.png"
-            },
-            {
-              "text": "2x Catch Candy",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png"
-            },
-            {
-              "text": "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candyxl.png"
-            },
-            {
-              "text": "3-hour Incense**",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png"
-            },
-            {
-              "text": "1-hour Lures*",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png"
-            },
-            {
-              "text": "Up to two Special Trades can be made per day*",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/trade.png"
-            },
-            {
-              "text": "Trades made will require 50% less Stardust*",
-              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png"
-            }
-          ],
-          "bonusDisclaimers": [
-            "* While most bonuses are only active on December 12 and 13 from 2:00 p.m. to 5:00 p.m. local time, these bonuses will be active from Saturday, December 12, at 9:00 a.m. to Sunday, December 13, at 9:00 p.m. local time.",
-            "** The three-hour Incense bonus excludes Daily Adventure Incense."
-          ],
-          "shinies": [
-            {
-              "name": "Vulpix",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00_shiny.png"
-            },
-            {
-              "name": "Ninetales",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_00_shiny.png"
-            },
-            {
-              "name": "Alolan Vulpix",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61_shiny.png"
-            },
-            {
-              "name": "Alolan Ninetales",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_038_61_shiny.png"
-            },
-            {
-              "name": "Grookey",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.s.icon.png"
-            },
-            {
-              "name": "Thwackey",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm811.s.icon.png"
-            },
-            {
-              "name": "Rillaboom",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.s.icon.png"
-            },
-            {
-              "name": "Scorbunny",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.s.icon.png"
-            },
-            {
-              "name": "Raboot",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm814.s.icon.png"
-            },
-            {
-              "name": "Cinderace",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm815.s.icon.png"
-            },
-            {
-              "name": "Lechonk",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.s.icon.png"
-            },
-            {
-              "name": "Oinkologne",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.s.icon.png"
-            },
-            {
-              "name": "Oinkologne",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm916.fFEMALE.s.icon.png"
-            },
-            {
-              "name": "Tinkatink",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.s.icon.png"
-            },
-            {
-              "name": "Tinkatuff",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm958.s.icon.png"
-            },
-            {
-              "name": "Tinkaton",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm959.s.icon.png"
-            },
-            {
-              "name": "Piplup",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00_shiny.png"
-            },
-            {
-              "name": "Prinplup",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_394_00_shiny.png"
-            },
-            {
-              "name": "Empoleon",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_395_00_shiny.png"
-            },
-            {
-              "name": "Zorua",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.s.icon.png"
-            },
-            {
-              "name": "Zoroark",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm571.s.icon.png"
-            },
-            {
-              "name": "Pawniard",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00_shiny.png"
-            },
-            {
-              "name": "Bisharp",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_625_00_shiny.png"
-            },
-            {
-              "name": "Kingambit",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm983.s.icon.png"
-            },
-            {
-              "name": "Sobble",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.s.icon.png"
-            },
-            {
-              "name": "Drizzile",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm817.s.icon.png"
-            },
-            {
-              "name": "Inteleon",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm818.s.icon.png"
-            },
-            {
-              "name": "Nickit",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.s.icon.png"
-            },
-            {
-              "name": "Thievul",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm828.s.icon.png"
-            },
-            {
-              "name": "Frigibax",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.s.icon.png"
-            },
-            {
-              "name": "Arctibax",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm997.s.icon.png"
-            },
-            {
-              "name": "Baxcalibur",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm998.s.icon.png"
-            },
-            {
-              "name": "Gible",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00_shiny.png"
-            },
-            {
-              "name": "Gabite",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_444_00_shiny.png"
-            },
-            {
-              "name": "Garchomp",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00_shiny.png"
-            },
-            {
-              "name": "Deino",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00_shiny.png"
-            },
-            {
-              "name": "Zweilous",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_634_00_shiny.png"
-            },
-            {
-              "name": "Hydreigon",
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_635_00_shiny.png"
-            }
-          ],
-          "specialresearch": [
-            {
-              "name": "December Community Day 2026 (1/4)",
-              "step": 1,
-              "tasks": [
-                {
-                  "text": "Catch 15 Pokémon",
-                  "reward": {
-                    "text": "Grookey",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm810.icon.png"
-                  }
-                },
-                {
-                  "text": "Make 10 Nice Throws",
-                  "reward": {
-                    "text": "Vulpix",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_037_00.png"
-                  }
-                },
-                {
-                  "text": "Catch 30 Pokémon",
-                  "reward": {
-                    "text": "Alolan Vulpix",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_037_61.png"
-                  }
-                },
-                {
-                  "text": "Make 20 Nice Throws",
-                  "reward": {
-                    "text": "Scorbunny",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm813.icon.png"
-                  }
-                }
-              ],
-              "rewards": [
-                {
-                  "text": "Piplup",
-                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_393_00.png"
-                },
-                {
-                  "text": "×2",
-                  "image": "https://cdn.leekduck.com/assets/img/items/Incense.png"
-                },
-                {
-                  "text": "×2026",
-                  "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
-                }
-              ]
-            },
-            {
-              "name": "December Community Day 2026 (2/4)",
-              "step": 2,
-              "tasks": [
-                {
-                  "text": "Catch 15 Pokémon",
-                  "reward": {
-                    "text": "Tinkatink",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm957.icon.png"
-                  }
-                },
-                {
-                  "text": "Make 10 Nice Throws",
-                  "reward": {
-                    "text": "Lechonk",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm915.icon.png"
-                  }
-                },
-                {
-                  "text": "Catch 30 Pokémon",
-                  "reward": {
-                    "text": "Frigibax",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm996.icon.png"
-                  }
-                },
-                {
-                  "text": "Make 20 Nice Throws",
-                  "reward": {
-                    "text": "Sobble",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm816.icon.png"
-                  }
-                }
-              ],
-              "rewards": [
-                {
-                  "text": "Deino",
-                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_633_00.png"
-                },
-                {
-                  "text": "×2",
-                  "image": "https://cdn.leekduck.com/assets/img/items/Star%20Piece.png"
-                },
-                {
-                  "text": "2026 XP",
-                  "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
-                }
-              ]
-            },
-            {
-              "name": "December Community Day 2026 (3/4)",
-              "step": 3,
-              "tasks": [
-                {
-                  "text": "Catch 15 Pokémon",
-                  "reward": {
-                    "text": "Nickit",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm827.icon.png"
-                  }
-                },
-                {
-                  "text": "Make 10 Nice Throws",
-                  "reward": {
-                    "text": "Zorua",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm570.icon.png"
-                  }
-                },
-                {
-                  "text": "Catch 30 Pokémon",
-                  "reward": {
-                    "text": "Pawniard",
-                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_624_00.png"
-                  }
-                }
-              ],
-              "rewards": [
-                {
-                  "text": "Gible",
-                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_443_00.png"
-                },
-                {
-                  "text": "×2",
-                  "image": "https://cdn.leekduck.com/assets/img/items/Lucky%20Egg.png"
-                },
-                {
-                  "text": "×2026",
-                  "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
-                }
-              ]
-            },
-            {
-              "name": "December Community Day 2026 (4/4)",
-              "step": 4,
-              "tasks": [
-                {
-                  "text": "Claim Reward!",
-                  "reward": {
-                    "text": "Rocket Radar ×1",
-                    "image": "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png"
-                  }
-                },
-                {
-                  "text": "Claim Reward!",
-                  "reward": {
-                    "text": "Silver Pinap Berry ×3",
-                    "image": "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png"
-                  }
-                },
-                {
-                  "text": "Claim Reward!",
-                  "reward": {
-                    "text": "Poffin ×1",
-                    "image": "https://cdn.leekduck.com/assets/img/items/Poffin.png"
-                  }
-                },
-                {
-                  "text": "Claim Reward!",
-                  "reward": {
-                    "text": "Incubator ×2",
-                    "image": "https://cdn.leekduck.com/assets/img/items/Incubator.png"
-                  }
-                },
-                {
-                  "text": "Claim Reward!",
-                  "reward": {
-                    "text": "Rare Candy ×3",
-                    "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png"
-                  }
-                }
-              ],
-              "rewards": [
-                {
-                  "text": "×1",
-                  "image": "https://cdn.leekduck.com/assets/img/items/Elite%20Charged%20TM.png"
-                },
-                {
-                  "text": "×1",
-                  "image": "https://cdn.leekduck.com/assets/img/items/Elite%20Fast%20TM.png"
-                },
-                {
-                  "text": "2026 XP",
-                  "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
-                }
-              ]
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": true
-        }
-      }
-    },
     {
       "eventID": "pokemon-champions-celebration-event-2026",
       "name": "Pokémon Champions Celebration Event 2026",
@@ -1082,17 +612,249 @@
     },
     {
       "eventID": "january-communitydayclassic2027",
-      "name": "January Community Day Classic",
+      "name": "Treecko Community Day Classic",
       "eventType": "community-day",
       "heading": "Community Day",
       "link": "https://leekduck.com/events/january-communitydayclassic2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-02-january-communitydayclassic2027/treecko-community-day-classic.jpg",
       "start": "2027-01-02T14:00:00.000",
       "end": "2027-01-02T17:00:00.000",
       "extraData": {
+        "communityday": {
+          "spawns": [
+            {
+              "name": "Treecko",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png"
+            }
+          ],
+          "bonuses": [
+            {
+              "text": "Increased Spawns",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png"
+            },
+            {
+              "text": "3x Catch XP",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png"
+            },
+            {
+              "text": "3-hour Incense*",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png"
+            },
+            {
+              "text": "1-hour Lures**",
+              "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png"
+            }
+          ],
+          "bonusDisclaimers": [
+            "* Incense activated during the event lasts for three hours. This excludes Daily Adventure Incense.",
+            "** The one-hour Lure Module bonus runs from 2:00 p.m. to 9:00 p.m. local time."
+          ],
+          "shinies": [
+            {
+              "name": "Treecko",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00_shiny.png"
+            },
+            {
+              "name": "Grovyle",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_253_00_shiny.png"
+            },
+            {
+              "name": "Sceptile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_254_00_shiny.png"
+            }
+          ],
+          "specialresearch": [
+            {
+              "name": "Treecko Community Day Classic (1/3)",
+              "step": 1,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Make 7 Nice Throws",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Make 5 Great Throws",
+                  "reward": {
+                    "text": "Lucky Egg ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Lucky%20Egg.png"
+                  }
+                },
+                {
+                  "text": "Make 5 Curveball Throws",
+                  "reward": {
+                    "text": "Incense ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Incense.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Treecko",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                },
+                {
+                  "text": "×50",
+                  "image": "https://cdn.leekduck.com/assets/img/candy/regular/252.png"
+                },
+                {
+                  "text": "×5",
+                  "image": "https://cdn.leekduck.com/assets/img/candy/xl/252.png"
+                }
+              ]
+            },
+            {
+              "name": "Treecko Community Day Classic (2/3)",
+              "step": 2,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Grovyle",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_253_00.png"
+                  }
+                },
+                {
+                  "text": "Use 3 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Use 5 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Charged TM ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Charged%20TM.png"
+                  }
+                },
+                {
+                  "text": "Use 7 Berries to help catch Pokémon",
+                  "reward": {
+                    "text": "Silver Pinap Berry ×3",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Silver%20Pinap%20Berry.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Treecko",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                },
+                {
+                  "text": "×7500",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Stardust.png"
+                },
+                {
+                  "text": "×3",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy.png"
+                }
+              ]
+            },
+            {
+              "name": "Treecko Community Day Classic (3/3)",
+              "step": 3,
+              "tasks": [
+                {
+                  "text": "Catch 3 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 5 Pokémon",
+                  "reward": {
+                    "text": "Treecko",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                  }
+                },
+                {
+                  "text": "Catch 10 Pokémon",
+                  "reward": {
+                    "text": "Sceptile",
+                    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_254_00.png"
+                  }
+                },
+                {
+                  "text": "Spin 3 PokéStops or Gyms",
+                  "reward": {
+                    "text": "Ultra Ball ×20",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Ultra%20Ball.png"
+                  }
+                },
+                {
+                  "text": "Spin 5 PokéStops or Gyms",
+                  "reward": {
+                    "text": "Rocket Radar ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Rocket%20Radar.png"
+                  }
+                },
+                {
+                  "text": "Explore 1 km",
+                  "reward": {
+                    "text": "Premium Battle Pass ×1",
+                    "image": "https://cdn.leekduck.com/assets/img/items/Premium%20Battle%20Pass.png"
+                  }
+                }
+              ],
+              "rewards": [
+                {
+                  "text": "Treecko",
+                  "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_252_00.png"
+                },
+                {
+                  "text": "10000 XP",
+                  "image": "https://cdn.leekduck.com/assets/img/icons/xp.png"
+                },
+                {
+                  "text": "×1",
+                  "image": "https://cdn.leekduck.com/assets/img/items/Rare%20Candy%20XL.png"
+                }
+              ]
+            }
+          ]
+        },
         "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
+          "hasSpawns": true,
+          "hasFieldResearchTasks": true
         }
       }
     },
