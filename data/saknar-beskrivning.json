@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-16T00:35:21.666Z",
+  "uppdaterad": "2026-12-16T15:30:58.781Z",
   "events": [
     {
       "name": "Minior Showers: Geminids 2026",
@@ -26,10 +26,22 @@
       "link": "https://leekduck.com/events/winter-holiday-2026/"
     },
     {
+      "name": "Holiday Gift Timed Research",
+      "typ": "timed-research",
+      "start": "2026-12-25T00:00:00.000",
+      "link": "https://leekduck.com/events/holiday-gift-timed-research/"
+    },
+    {
       "name": "Pokémon GO and Duolingo Timed Research",
       "typ": "timed-research",
       "start": "2026-11-17T10:00:00.000",
       "link": "https://leekduck.com/events/duolingo-timed-research-2026/"
+    },
+    {
+      "name": "Earn XP Every Day",
+      "typ": "timed-research",
+      "start": "2026-12-15T10:00:00.000",
+      "link": "https://leekduck.com/events/earn-xp-every-day/"
     },
     {
       "name": "New Year's 2027",

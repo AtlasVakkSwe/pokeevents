@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-16T00:35:21.666Z",
+  "uppdaterad": "2026-12-16T15:30:58.781Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
@@ -65,6 +65,21 @@
       "rubrik": "3 stjärnor",
       "pokemon": [
         {
+          "namn": "Wobbuffet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm202.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Chimecho",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm358.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Hisuian Braviary",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm628.fHISUIAN.icon.png",
+          "shiny": true
+        },
+        {
           "namn": "Shadow Onix",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
           "shiny": true
@@ -84,6 +99,26 @@
     {
       "rubrik": "1 stjärna",
       "pokemon": [
+        {
+          "namn": "Sableye",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Meditite",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm307.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Timburr",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm532.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Yamask",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm562.icon.png",
+          "shiny": true
+        },
         {
           "namn": "Shadow Dratini",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png",

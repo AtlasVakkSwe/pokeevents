@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-16T00:35:21.666Z",
+  "uppdaterad": "2026-12-16T15:30:58.781Z",
   "events": [
     {
       "id": "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition",
@@ -384,6 +384,21 @@
       ]
     },
     {
+      "id": "holiday-gift-timed-research",
+      "name": "Holiday Gift Timed Research",
+      "namn": "Holiday Gift Timed Research",
+      "typ": "timed-research",
+      "typRubrik": "Tidsbegränsad forskning",
+      "link": "https://leekduck.com/events/holiday-gift-timed-research/",
+      "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+      "start": "2026-12-25T00:00:00.000",
+      "end": "2026-12-28T20:00:00.000",
+      "region": "galler",
+      "sammanfattning": null,
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
       "id": "max-mondays-2026-12-28",
       "name": "Dynamax Magikarp during Max Monday",
       "namn": "Max-måndag: Magikarp",
@@ -536,6 +551,21 @@
         "Rökelse räcker i 3 timmar",
         "Lockmoduler räcker i 1 timme"
       ]
+    },
+    {
+      "id": "earn-xp-every-day",
+      "name": "Earn XP Every Day",
+      "namn": "Earn XP Every Day",
+      "typ": "timed-research",
+      "typRubrik": "Tidsbegränsad forskning",
+      "link": "https://leekduck.com/events/earn-xp-every-day/",
+      "image": "https://cdn.leekduck.com/assets/img/events/winter-timed-research.jpg",
+      "start": "2026-12-15T10:00:00.000",
+      "end": "2027-01-03T10:00:00.000",
+      "region": "galler",
+      "sammanfattning": null,
+      "pokemon": [],
+      "bonusar": []
     },
     {
       "id": "new-years-2027",
@@ -728,13 +758,35 @@
       "typ": "event",
       "typRubrik": "Event",
       "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-winter-marathon-warming-up-2027/winter-marathon-warming-up-2027.jpg",
       "start": "2027-01-05T10:00:00.000",
       "end": "2027-01-11T20:00:00.000",
       "region": "galler",
-      "sammanfattning": null,
-      "pokemon": [],
-      "bonusar": []
+      "sammanfattning": "Särskilda Pokémon dyker upp under eventet. Se listan.",
+      "pokemon": [
+        {
+          "namn": "Mankey",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_056_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Machop",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Makuhita",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_296_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Scraggy",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_559_00.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:"
     },
     {
       "id": "max-mondays-2027-01-11",
@@ -840,18 +892,33 @@
     },
     {
       "id": "january-communityday2027",
-      "name": "January Community Day",
-      "namn": "Community Day i januari",
+      "name": "Charcadet Community Day",
+      "namn": "Community Day: Charcadet",
       "typ": "community-day",
       "typRubrik": "Community Day",
       "link": "https://leekduck.com/events/january-communityday2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/cd-default.jpg",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-16-january-communityday2027/charcadet-community-day.jpg",
       "start": "2027-01-16T14:00:00.000",
       "end": "2027-01-16T17:00:00.000",
       "region": "galler",
-      "sammanfattning": "Community Day! Extra många dyker upp och det finns bonusar hela tiden.",
-      "pokemon": [],
-      "bonusar": []
+      "sammanfattning": "Community Day med Charcadet! Extra många dyker upp och det finns bonusar hela tiden.",
+      "pokemon": [
+        {
+          "namn": "Charcadet",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm935.icon.png",
+          "shiny": false
+        }
+      ],
+      "bonusar": [
+        "Extra många Pokémon dyker upp",
+        "Trippelt stjärnstoft när du fångar",
+        "Dubbelt godis när du fångar",
+        "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
+        "Rökelse räcker i 3 timmar",
+        "Lockmoduler räcker i 1 timme",
+        "One additional Special Trade for a maximum of two for the day",
+        "50% less Stardust for trades"
+      ]
     },
     {
       "id": "choose-your-path-daydream-destinations-2027-01-12",
