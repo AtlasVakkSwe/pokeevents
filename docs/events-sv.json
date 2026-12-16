@@ -1,175 +1,6 @@
 {
-  "uppdaterad": "2026-12-14T21:20:00.107Z",
+  "uppdaterad": "2026-12-16T00:35:21.666Z",
   "events": [
-    {
-      "id": "pokemon-champions-celebration-event-2026",
-      "name": "Pokémon Champions Celebration Event 2026",
-      "namn": "Pokémon Champions Celebration Event 2026",
-      "typ": "event",
-      "typRubrik": "Event",
-      "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
-      "start": "2026-12-08T10:00:00.000",
-      "end": "2026-12-14T20:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Särskilda Pokémon dyker upp under eventet. Se listan.",
-      "pokemon": [
-        {
-          "namn": "Charmander",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Porygon",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Mudkip",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Bagon",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Starly",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Cottonee",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Wimpod",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Grookey",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Flamigo",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Grumpig",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Flygon",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Absol",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_359_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Gible",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": [],
-      "pokemonRubrik": "Finns att fånga:",
-      "raids": [
-        {
-          "namn": "Bagon",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Litten",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Frigibax",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Raichu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_026_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Garchomp",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_445_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Rillaboom",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Latias",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Latios",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Heatran",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_485_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Cobalion",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_638_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Terrakion",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_639_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Virizion",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_640_00.png",
-          "shiny": true
-        },
-        {
-          "namn": "Regieleki",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Regidrago",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
-          "shiny": true
-        }
-      ]
-    },
-    {
-      "id": "max-mondays-2026-12-14",
-      "name": "Dynamax Eevee during Max Monday",
-      "namn": "Max-måndag: Eevee",
-      "typ": "max-mondays",
-      "typRubrik": "Max-måndag",
-      "link": "https://leekduck.com/events/max-mondays-2026-12-14/",
-      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "start": "2026-12-14T06:00:00.000",
-      "end": "2026-12-14T21:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Eevee i Max-strider hela dagen.",
-      "pokemon": [],
-      "bonusar": []
-    },
     {
       "id": "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition",
       "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
@@ -722,6 +553,21 @@
       "bonusar": []
     },
     {
+      "id": "max-mondays-2027-01-04",
+      "name": "Dynamax Roggenrola during Max Monday",
+      "namn": "Max-måndag: Roggenrola",
+      "typ": "max-mondays",
+      "typRubrik": "Max-måndag",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-04/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-04T06:00:00.000",
+      "end": "2027-01-04T21:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Roggenrola i Max-strider hela dagen.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
       "id": "go-pass-december-2026",
       "name": "GO Pass: December",
       "namn": "GO Pass: December",
@@ -825,6 +671,42 @@
       "bonusar": []
     },
     {
+      "id": "raidhour20270106",
+      "name": "Mega Latios Raid Hour",
+      "namn": "Raidtimme: Mega Latios",
+      "typ": "raid-hour",
+      "typRubrik": "Raidtimme",
+      "link": "https://leekduck.com/events/raidhour20270106/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-06T18:00:00.000",
+      "end": "2027-01-06T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Raidtimme! Extra många raider i en timme.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "pokemonspotlighthour2027-01-07",
+      "name": "Machop Spotlight Hour",
+      "namn": "Rampljustimme: Machop",
+      "typ": "pokemon-spotlight-hour",
+      "typRubrik": "Rampljustimme",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-07T18:00:00.000",
+      "end": "2027-01-07T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Machop dyker upp extra ofta. Kan vara shiny! ✨ Bonus: Dubbelt godis när du skickar iväg Pokémon.",
+      "pokemon": [
+        {
+          "namn": "Machop",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": []
+    },
+    {
       "id": "super-mega-raid-day-january-2027",
       "name": "Super Mega Raid Day",
       "namn": "Raiddag",
@@ -836,6 +718,36 @@
       "end": "2027-01-09T17:00:00.000",
       "region": "galler",
       "sammanfattning": "Raiddag! Extra många raider hela dagen.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "winter-marathon-warming-up-2027",
+      "name": "Winter Marathon: Warming Up",
+      "namn": "Winter Marathon: Warming Up",
+      "typ": "event",
+      "typRubrik": "Event",
+      "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-01-05T10:00:00.000",
+      "end": "2027-01-11T20:00:00.000",
+      "region": "galler",
+      "sammanfattning": null,
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "max-mondays-2027-01-11",
+      "name": "Dynamax Slowpoke during Max Monday",
+      "namn": "Max-måndag: Slowpoke",
+      "typ": "max-mondays",
+      "typRubrik": "Max-måndag",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-11/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-11T06:00:00.000",
+      "end": "2027-01-11T21:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Slowpoke i Max-strider hela dagen.",
       "pokemon": [],
       "bonusar": []
     },
@@ -852,6 +764,63 @@
       "region": "galler",
       "sammanfattning": "Nytt i GO Battle League (strider mot andra spelare).",
       "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "mega-latios-in-mega-raids-january-2027",
+      "name": "Mega Latios in Mega Raids",
+      "namn": "Mega Latios i Mega-raider",
+      "typ": "raid-battles",
+      "typRubrik": "Raider",
+      "link": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-01-12T22:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Mega Latios finns i raid. Kan vara shiny! ✨",
+      "pokemon": [
+        {
+          "namn": "Mega Latios",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": []
+    },
+    {
+      "id": "raidhour20270113",
+      "name": "Mega Latias Raid Hour",
+      "namn": "Raidtimme: Mega Latias",
+      "typ": "raid-hour",
+      "typRubrik": "Raidtimme",
+      "link": "https://leekduck.com/events/raidhour20270113/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-13T18:00:00.000",
+      "end": "2027-01-13T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Raidtimme! Extra många raider i en timme.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "pokemonspotlighthour2027-01-14",
+      "name": "Shroomish Spotlight Hour",
+      "namn": "Rampljustimme: Shroomish",
+      "typ": "pokemon-spotlight-hour",
+      "typRubrik": "Rampljustimme",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-14T18:00:00.000",
+      "end": "2027-01-14T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Shroomish dyker upp extra ofta. Kan vara shiny! ✨ Bonus: Dubbelt stjärnstoft när du fångar.",
+      "pokemon": [
+        {
+          "namn": "Shroomish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+          "shiny": true
+        }
+      ],
       "bonusar": []
     },
     {
@@ -900,6 +869,21 @@
       "bonusar": []
     },
     {
+      "id": "max-mondays-2027-01-18",
+      "name": "Dynamax Mareanie during Max Monday",
+      "namn": "Max-måndag: Mareanie",
+      "typ": "max-mondays",
+      "typRubrik": "Max-måndag",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-18/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-18T06:00:00.000",
+      "end": "2027-01-18T21:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Mareanie i Max-strider hela dagen.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
       "id": "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition",
       "name": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
       "namn": "Ultra League: Mega Edition and Jungle Cup: Great League Edition",
@@ -912,6 +896,73 @@
       "region": "galler",
       "sammanfattning": "Nytt i GO Battle League (strider mot andra spelare).",
       "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "mega-latias-in-mega-raids-january-2027",
+      "name": "Mega Latias in Mega Raids",
+      "namn": "Mega Latias i Mega-raider",
+      "typ": "raid-battles",
+      "typRubrik": "Raider",
+      "link": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "start": "2027-01-13T06:00:00.000",
+      "end": "2027-01-19T22:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Mega Latias finns i raid. Kan vara shiny! ✨",
+      "pokemon": [
+        {
+          "namn": "Mega Latias",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": []
+    },
+    {
+      "id": "raidhour20270120",
+      "name": "Raikou, Entei, and Suicune Raid Hour",
+      "namn": "Raidtimme: Raikou, Entei och Suicune",
+      "typ": "raid-hour",
+      "typRubrik": "Raidtimme",
+      "link": "https://leekduck.com/events/raidhour20270120/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-20T18:00:00.000",
+      "end": "2027-01-20T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Raidtimme! Extra många raider i en timme.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "pokemonspotlighthour2027-01-21",
+      "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+      "namn": "Rampljustimme: Goldeen, Remoraid och Finneon",
+      "typ": "pokemon-spotlight-hour",
+      "typRubrik": "Rampljustimme",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-21T18:00:00.000",
+      "end": "2027-01-21T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Goldeen dyker upp extra ofta. Kan vara shiny! ✨ Bonus: Dubbel XP när du utvecklar.",
+      "pokemon": [
+        {
+          "namn": "Goldeen",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Remoraid",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Finneon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
+          "shiny": true
+        }
+      ],
       "bonusar": []
     },
     {
@@ -930,6 +981,36 @@
       "bonusar": []
     },
     {
+      "id": "gone-fishing-2027",
+      "name": "Gone Fishing",
+      "namn": "Gone Fishing",
+      "typ": "event",
+      "typRubrik": "Event",
+      "link": "https://leekduck.com/events/gone-fishing-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-01-19T10:00:00.000",
+      "end": "2027-01-25T20:00:00.000",
+      "region": "galler",
+      "sammanfattning": null,
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "max-mondays-2027-01-25",
+      "name": "Dynamax Trapinch during Max Monday",
+      "namn": "Max-måndag: Trapinch",
+      "typ": "max-mondays",
+      "typRubrik": "Max-måndag",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-25/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-25T06:00:00.000",
+      "end": "2027-01-25T21:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Trapinch i Max-strider hela dagen.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
       "id": "gbl-daydream-destinations_master-league-mega-edition_master-league",
       "name": "Master League: Mega Edition and Master League | Daydream Destinations",
       "namn": "Master League: Mega Edition and Master League",
@@ -942,6 +1023,94 @@
       "region": "galler",
       "sammanfattning": "Nytt i GO Battle League (strider mot andra spelare).",
       "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "mega-mawile-in-mega-raids-january-2027",
+      "name": "Mega Mawile in Mega Raids",
+      "namn": "Mega Mawile i Mega-raider",
+      "typ": "raid-battles",
+      "typRubrik": "Raider",
+      "link": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2027-01-20T06:00:00.000",
+      "end": "2027-01-26T22:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Mega Mawile finns i raid. Kan vara shiny! ✨",
+      "pokemon": [
+        {
+          "namn": "Mega Mawile",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": []
+    },
+    {
+      "id": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+      "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+      "namn": "Raikou, Entei och Suicune i 5-stjärniga raider",
+      "typ": "raid-battles",
+      "typRubrik": "Raider",
+      "link": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+      "start": "2027-01-20T06:00:00.000",
+      "end": "2027-01-26T22:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Raikou, Entei, Suicune finns i raid. Kan vara shiny! ✨",
+      "pokemon": [
+        {
+          "namn": "Raikou",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Entei",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Suicune",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": []
+    },
+    {
+      "id": "raidhour20270127",
+      "name": "Reshiram Raid Hour",
+      "namn": "Raidtimme: Reshiram",
+      "typ": "raid-hour",
+      "typRubrik": "Raidtimme",
+      "link": "https://leekduck.com/events/raidhour20270127/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-27T18:00:00.000",
+      "end": "2027-01-27T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Raidtimme! Extra många raider i en timme.",
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "pokemonspotlighthour2027-01-28",
+      "name": "Stunky Spotlight Hour",
+      "namn": "Rampljustimme: Stunky",
+      "typ": "pokemon-spotlight-hour",
+      "typRubrik": "Rampljustimme",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-28T18:00:00.000",
+      "end": "2027-01-28T19:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Stunky dyker upp extra ofta. Kan vara shiny! ✨ Bonus: Dubbel XP när du fångar.",
+      "pokemon": [
+        {
+          "namn": "Stunky",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+          "shiny": true
+        }
+      ],
       "bonusar": []
     },
     {
@@ -987,6 +1156,69 @@
       "region": "galler",
       "sammanfattning": "Nytt i GO Battle League (strider mot andra spelare).",
       "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "shadow-palkia-in-shadow-raids-january-2027",
+      "name": "Shadow Palkia in Shadow Raids",
+      "namn": "Shadow Palkia i Shadow-raider",
+      "typ": "raid-battles",
+      "typRubrik": "Raider",
+      "link": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Palkia finns i raid.",
+      "pokemon": [
+        {
+          "namn": "Palkia",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
+          "shiny": false
+        }
+      ],
+      "bonusar": []
+    },
+    {
+      "id": "mega-steelix-in-mega-raids-january-2027",
+      "name": "Mega Steelix in Mega Raids",
+      "namn": "Mega Steelix i Mega-raider",
+      "typ": "raid-battles",
+      "typRubrik": "Raider",
+      "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2027-01-27T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Mega Steelix finns i raid. Kan vara shiny! ✨",
+      "pokemon": [
+        {
+          "namn": "Mega Steelix",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": []
+    },
+    {
+      "id": "reshiram-in-5-star-raid-battles-january-2027",
+      "name": "Reshiram in 5-star Raid Battles",
+      "namn": "Reshiram i 5-stjärniga raider",
+      "typ": "raid-battles",
+      "typRubrik": "Raider",
+      "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+      "start": "2027-01-27T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Reshiram finns i raid. Kan vara shiny! ✨",
+      "pokemon": [
+        {
+          "namn": "Reshiram",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
+          "shiny": true
+        }
+      ],
       "bonusar": []
     },
     {

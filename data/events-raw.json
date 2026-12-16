@@ -1,38 +1,6 @@
 {
-  "hamtad": "2026-12-14T21:20:00.107Z",
+  "hamtad": "2026-12-16T00:35:21.666Z",
   "events": [
-    {
-      "eventID": "pokemon-champions-celebration-event-2026",
-      "name": "Pokémon Champions Celebration Event 2026",
-      "eventType": "event",
-      "heading": "Event",
-      "link": "https://leekduck.com/events/pokemon-champions-celebration-event-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-08-pokemon-champions-celebration-event-2026/pokemon-champions-celebration-event-2026.jpg",
-      "start": "2026-12-08T10:00:00.000",
-      "end": "2026-12-14T20:00:00.000",
-      "extraData": {
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "max-mondays-2026-12-14",
-      "name": "Dynamax Eevee during Max Monday",
-      "eventType": "max-mondays",
-      "heading": "Max Mondays",
-      "link": "https://leekduck.com/events/max-mondays-2026-12-14/",
-      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
-      "start": "2026-12-14T06:00:00.000",
-      "end": "2026-12-14T21:00:00.000",
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
     {
       "eventID": "gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-league-edition",
       "name": "Great League: Mega Edition and Mountain Cup: Great League Edition | Daydream Destinations",
@@ -875,6 +843,22 @@
       }
     },
     {
+      "eventID": "max-mondays-2027-01-04",
+      "name": "Dynamax Roggenrola during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-04/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-04T06:00:00.000",
+      "end": "2027-01-04T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
       "eventID": "go-pass-december-2026",
       "name": "GO Pass: December",
       "eventType": "go-pass",
@@ -1022,6 +1006,51 @@
       }
     },
     {
+      "eventID": "raidhour20270106",
+      "name": "Mega Latios Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270106/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-06T18:00:00.000",
+      "end": "2027-01-06T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-07",
+      "name": "Machop Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-07/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-07T18:00:00.000",
+      "end": "2027-01-07T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Machop",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png",
+          "bonus": "2× Transfer Candy",
+          "list": [
+            {
+              "name": "Machop",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_066_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
       "eventID": "super-mega-raid-day-january-2027",
       "name": "Super Mega Raid Day",
       "eventType": "raid-day",
@@ -1030,6 +1059,38 @@
       "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
       "start": "2027-01-09T14:00:00.000",
       "end": "2027-01-09T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "winter-marathon-warming-up-2027",
+      "name": "Winter Marathon: Warming Up",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-01-05T10:00:00.000",
+      "end": "2027-01-11T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2027-01-11",
+      "name": "Dynamax Slowpoke during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-11/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-11T06:00:00.000",
+      "end": "2027-01-11T21:00:00.000",
       "extraData": {
         "generic": {
           "hasSpawns": false,
@@ -1049,6 +1110,86 @@
       "extraData": {
         "generic": {
           "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-latios-in-mega-raids-january-2027",
+      "name": "Mega Latios in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-01-12T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Latios",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Latios",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_381_00_shiny.png"
+            },
+            {
+              "name": "Mega Latios",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20270113",
+      "name": "Mega Latias Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270113/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-13T18:00:00.000",
+      "end": "2027-01-13T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-14",
+      "name": "Shroomish Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-14/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-14T18:00:00.000",
+      "end": "2027-01-14T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Shroomish",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png",
+          "bonus": "2× Catch Stardust",
+          "list": [
+            {
+              "name": "Shroomish",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_285_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
           "hasFieldResearchTasks": false
         }
       }
@@ -1105,6 +1246,22 @@
       }
     },
     {
+      "eventID": "max-mondays-2027-01-18",
+      "name": "Dynamax Mareanie during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-18/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-18T06:00:00.000",
+      "end": "2027-01-18T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
       "eventID": "gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-league-edition",
       "name": "Ultra League: Mega Edition and Jungle Cup: Great League Edition | Daydream Destinations",
       "eventType": "go-battle-league",
@@ -1116,6 +1273,96 @@
       "extraData": {
         "generic": {
           "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-latias-in-mega-raids-january-2027",
+      "name": "Mega Latias in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-latios-mega-latias.jpg",
+      "start": "2027-01-13T06:00:00.000",
+      "end": "2027-01-19T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Latias",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Latias",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_380_00_shiny.png"
+            },
+            {
+              "name": "Mega Latias",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20270120",
+      "name": "Raikou, Entei, and Suicune Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270120/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-20T18:00:00.000",
+      "end": "2027-01-20T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-21",
+      "name": "Goldeen, Remoraid, and Finneon Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-21/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-21T18:00:00.000",
+      "end": "2027-01-21T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Goldeen",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+          "bonus": "2× Evolution XP",
+          "list": [
+            {
+              "name": "Goldeen",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png"
+            },
+            {
+              "name": "Remoraid",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png"
+            },
+            {
+              "name": "Finneon",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
           "hasFieldResearchTasks": false
         }
       }
@@ -1137,6 +1384,38 @@
       }
     },
     {
+      "eventID": "gone-fishing-2027",
+      "name": "Gone Fishing",
+      "eventType": "event",
+      "heading": "Event",
+      "link": "https://leekduck.com/events/gone-fishing-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "start": "2027-01-19T10:00:00.000",
+      "end": "2027-01-25T20:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "max-mondays-2027-01-25",
+      "name": "Dynamax Trapinch during Max Monday",
+      "eventType": "max-mondays",
+      "heading": "Max Mondays",
+      "link": "https://leekduck.com/events/max-mondays-2027-01-25/",
+      "image": "https://cdn.leekduck.com/assets/img/events/max-battles-kanto.jpg",
+      "start": "2027-01-25T06:00:00.000",
+      "end": "2027-01-25T21:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
       "eventID": "gbl-daydream-destinations_master-league-mega-edition_master-league",
       "name": "Master League: Mega Edition and Master League | Daydream Destinations",
       "eventType": "go-battle-league",
@@ -1148,6 +1427,135 @@
       "extraData": {
         "generic": {
           "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-mawile-in-mega-raids-january-2027",
+      "name": "Mega Mawile in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2027-01-20T06:00:00.000",
+      "end": "2027-01-26T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Mawile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Mawile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_00_shiny.png"
+            },
+            {
+              "name": "Mega Mawile",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_303_51_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raikou-entei-suicune-in-5-star-raid-battles-january-2027",
+      "name": "Raikou, Entei, and Suicune in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/ultrabonusbeasts.jpg",
+      "start": "2027-01-20T06:00:00.000",
+      "end": "2027-01-26T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Raikou",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00.png",
+              "canBeShiny": true
+            },
+            {
+              "name": "Entei",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00.png",
+              "canBeShiny": true
+            },
+            {
+              "name": "Suicune",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Raikou",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_243_00_shiny.png"
+            },
+            {
+              "name": "Entei",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_244_00_shiny.png"
+            },
+            {
+              "name": "Suicune",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_245_00_shiny.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "raidhour20270127",
+      "name": "Reshiram Raid Hour",
+      "eventType": "raid-hour",
+      "heading": "Raid Hour",
+      "link": "https://leekduck.com/events/raidhour20270127/",
+      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
+      "start": "2027-01-27T18:00:00.000",
+      "end": "2027-01-27T19:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "pokemonspotlighthour2027-01-28",
+      "name": "Stunky Spotlight Hour",
+      "eventType": "pokemon-spotlight-hour",
+      "heading": "Pokémon Spotlight Hour",
+      "link": "https://leekduck.com/events/pokemonspotlighthour2027-01-28/",
+      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
+      "start": "2027-01-28T18:00:00.000",
+      "end": "2027-01-28T19:00:00.000",
+      "extraData": {
+        "spotlight": {
+          "name": "Stunky",
+          "canBeShiny": true,
+          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png",
+          "bonus": "2× Catch XP",
+          "list": [
+            {
+              "name": "Stunky",
+              "canBeShiny": true,
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_434_00.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": true,
           "hasFieldResearchTasks": false
         }
       }
@@ -1194,6 +1602,98 @@
       "start": "2027-01-26T21:00:00.000Z",
       "end": "2027-02-02T21:00:00.000Z",
       "extraData": {
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "shadow-palkia-in-shadow-raids-january-2027",
+      "name": "Shadow Palkia in Shadow Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/palkiaraid.jpg",
+      "start": "2027-01-06T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Palkia",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_484_00.png",
+              "canBeShiny": false
+            }
+          ],
+          "shinies": []
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "mega-steelix-in-mega-raids-january-2027",
+      "name": "Mega Steelix in Mega Raids",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
+      "start": "2027-01-27T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Mega Steelix",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.icon.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Steelix",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_208_00_shiny.png"
+            },
+            {
+              "name": "Mega Steelix",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm208.fMEGA.s.icon.png"
+            }
+          ]
+        },
+        "generic": {
+          "hasSpawns": false,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "reshiram-in-5-star-raid-battles-january-2027",
+      "name": "Reshiram in 5-star Raid Battles",
+      "eventType": "raid-battles",
+      "heading": "Raid Battles",
+      "link": "https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/reshiram.jpg",
+      "start": "2027-01-27T06:00:00.000",
+      "end": "2027-02-02T22:00:00.000",
+      "extraData": {
+        "raidbattles": {
+          "bosses": [
+            {
+              "name": "Reshiram",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00.png",
+              "canBeShiny": true
+            }
+          ],
+          "shinies": [
+            {
+              "name": "Reshiram",
+              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_643_00_shiny.png"
+            }
+          ]
+        },
         "generic": {
           "hasSpawns": false,
           "hasFieldResearchTasks": false

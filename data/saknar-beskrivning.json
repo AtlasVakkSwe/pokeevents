@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-14T21:20:00.107Z",
+  "uppdaterad": "2026-12-16T00:35:21.666Z",
   "events": [
     {
       "name": "Minior Showers: Geminids 2026",
@@ -44,6 +44,12 @@
       "link": "https://leekduck.com/events/go-pass-december-2026/"
     },
     {
+      "name": "Winter Marathon: Warming Up",
+      "typ": "event",
+      "start": "2027-01-05T10:00:00.000",
+      "link": "https://leekduck.com/events/winter-marathon-warming-up-2027/"
+    },
+    {
       "name": "adidas × Pokémon Timed Research",
       "typ": "research",
       "start": "2026-09-25T10:00:00.000",
@@ -60,6 +66,12 @@
       "typ": "max-battles",
       "start": "2027-01-23T14:00:00.000",
       "link": "https://leekduck.com/events/max-battle-day-january-2027/"
+    },
+    {
+      "name": "Gone Fishing",
+      "typ": "event",
+      "start": "2027-01-19T10:00:00.000",
+      "link": "https://leekduck.com/events/gone-fishing-2027/"
     },
     {
       "name": "Choose Your Path: Daydream Destinations (January 26, 2027)",

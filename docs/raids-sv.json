@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-14T21:20:00.107Z",
+  "uppdaterad": "2026-12-16T00:35:21.666Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
@@ -65,21 +65,6 @@
       "rubrik": "3 stjärnor",
       "pokemon": [
         {
-          "namn": "Raichu",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm26.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Garchomp",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm445.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Rillaboom",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm812.icon.png",
-          "shiny": true
-        },
-        {
           "namn": "Shadow Onix",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm95.icon.png",
           "shiny": true
@@ -99,21 +84,6 @@
     {
       "rubrik": "1 stjärna",
       "pokemon": [
-        {
-          "namn": "Bagon",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm371.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Litten",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm725.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Frigibax",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
-          "shiny": true
-        },
         {
           "namn": "Shadow Dratini",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm147.icon.png",
