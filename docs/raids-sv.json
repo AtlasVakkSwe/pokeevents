@@ -1,47 +1,12 @@
 {
-  "uppdaterad": "2026-12-16T15:30:58.781Z",
+  "uppdaterad": "2026-12-17T11:07:57.550Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
       "pokemon": [
         {
-          "namn": "Latias",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm380.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Latios",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm381.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Heatran",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm485.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Cobalion",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm638.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Terrakion",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm639.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Virizion",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm640.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Regieleki",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm894.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Regidrago",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm895.icon.png",
+          "namn": "Ho-Oh",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png",
           "shiny": true
         },
         {
@@ -55,8 +20,8 @@
       "rubrik": "Mega",
       "pokemon": [
         {
-          "namn": "Mega Gengar",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm94.fMEGA.icon.png",
+          "namn": "Mega Skarmory",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png",
           "shiny": true
         }
       ]
@@ -65,18 +30,18 @@
       "rubrik": "3 stjärnor",
       "pokemon": [
         {
-          "namn": "Wobbuffet",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm202.icon.png",
+          "namn": "Alolan Golem",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png",
           "shiny": true
         },
         {
-          "namn": "Chimecho",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm358.icon.png",
+          "namn": "Magneton",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png",
           "shiny": true
         },
         {
-          "namn": "Hisuian Braviary",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm628.fHISUIAN.icon.png",
+          "namn": "Alolan Marowak",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png",
           "shiny": true
         },
         {
@@ -100,23 +65,23 @@
       "rubrik": "1 stjärna",
       "pokemon": [
         {
-          "namn": "Sableye",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm302.icon.png",
+          "namn": "Hisuian Growlithe",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png",
           "shiny": true
         },
         {
-          "namn": "Meditite",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm307.icon.png",
+          "namn": "Bronzor",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png",
           "shiny": true
         },
         {
-          "namn": "Timburr",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm532.icon.png",
+          "namn": "Helioptile",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png",
           "shiny": true
         },
         {
-          "namn": "Yamask",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm562.icon.png",
+          "namn": "Dedenne",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png",
           "shiny": true
         },
         {
