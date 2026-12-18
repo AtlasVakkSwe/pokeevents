@@ -1,38 +1,6 @@
 {
-  "hamtad": "2026-12-17T11:07:57.550Z",
+  "hamtad": "2026-12-18T10:41:23.567Z",
   "events": [
-    {
-      "eventID": "raidhour20261216",
-      "name": "Ho-Oh Raid Hour",
-      "eventType": "raid-hour",
-      "heading": "Raid Hour",
-      "link": "https://leekduck.com/events/raidhour20261216/",
-      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-      "start": "2026-12-16T18:00:00.000",
-      "end": "2026-12-16T19:00:00.000",
-      "extraData": {
-        "generic": {
-          "hasSpawns": false,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
-    {
-      "eventID": "minior-showers-geminids-2026",
-      "name": "Minior Showers: Geminids 2026",
-      "eventType": "event",
-      "heading": "Event",
-      "link": "https://leekduck.com/events/minior-showers-geminids-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/minior-showers-2026.jpg",
-      "start": "2026-12-11T17:00:00.000",
-      "end": "2026-12-16T23:59:00.000",
-      "extraData": {
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
     {
       "eventID": "pokemonspotlighthour2026-12-17",
       "name": "Bergmite Spotlight Hour",
@@ -440,7 +408,7 @@
       "heading": "Timed Research",
       "link": "https://leekduck.com/events/duolingo-timed-research-2026/",
       "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-11-17-duolingo-timed-research-2026/duolingo-timed-research-2026.jpg",
-      "start": "2026-11-17T10:00:00.000",
+      "start": "2026-11-17T01:00:00.000Z",
       "end": "2026-12-31T23:59:00.000",
       "extraData": {
         "generic": {
@@ -938,12 +906,12 @@
       }
     },
     {
-      "eventID": "super-mega-raid-day-january-2027",
-      "name": "Super Mega Raid Day",
+      "eventID": "froslass-super-mega-raid-day-2027",
+      "name": "Froslass Super Mega Raid Day",
       "eventType": "raid-day",
       "heading": "Raid Day",
-      "link": "https://leekduck.com/events/super-mega-raid-day-january-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "link": "https://leekduck.com/events/froslass-super-mega-raid-day-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/froslass-super-mega-raid-day-2027.jpg",
       "start": "2027-01-09T14:00:00.000",
       "end": "2027-01-09T17:00:00.000",
       "extraData": {
@@ -1360,6 +1328,22 @@
         },
         "generic": {
           "hasSpawns": true,
+          "hasFieldResearchTasks": false
+        }
+      }
+    },
+    {
+      "eventID": "gigantamax-inteleon-max-battle-day-makeup",
+      "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+      "eventType": "max-battles",
+      "heading": "Max Battles",
+      "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-17-gigantamax-inteleon-max-battle-day-makeup/gigantamax-inteleon-max-battle-day-makeup.jpg",
+      "start": "2027-01-17T14:00:00.000",
+      "end": "2027-01-17T17:00:00.000",
+      "extraData": {
+        "generic": {
+          "hasSpawns": false,
           "hasFieldResearchTasks": false
         }
       }

@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-17T11:07:57.550Z",
+  "uppdaterad": "2026-12-18T10:41:23.567Z",
   "events": [
     {
       "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
@@ -28,7 +28,7 @@
     {
       "name": "Pokémon GO and Duolingo Timed Research",
       "typ": "timed-research",
-      "start": "2026-11-17T10:00:00.000",
+      "start": "2026-11-17T01:00:00.000Z",
       "link": "https://leekduck.com/events/duolingo-timed-research-2026/"
     },
     {
@@ -60,6 +60,12 @@
       "typ": "research",
       "start": "2026-09-25T10:00:00.000",
       "link": "https://leekduck.com/events/pokemon-x-adidas-2026/"
+    },
+    {
+      "name": "[Makeup] Gigantamax Inteleon Max Battle Day",
+      "typ": "max-battles",
+      "start": "2027-01-17T14:00:00.000",
+      "link": "https://leekduck.com/events/gigantamax-inteleon-max-battle-day-makeup/"
     },
     {
       "name": "Choose Your Path: Daydream Destinations (January 12, 2027)",
