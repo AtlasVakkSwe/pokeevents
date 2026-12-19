@@ -1,27 +1,6 @@
 {
-  "uppdaterad": "2026-12-18T10:41:23.567Z",
+  "uppdaterad": "2026-12-19T10:13:09.047Z",
   "events": [
-    {
-      "id": "pokemonspotlighthour2026-12-17",
-      "name": "Bergmite Spotlight Hour",
-      "namn": "Rampljustimme: Bergmite",
-      "typ": "pokemon-spotlight-hour",
-      "typRubrik": "Rampljustimme",
-      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-17/",
-      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-12-17T18:00:00.000",
-      "end": "2026-12-17T19:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Bergmite dyker upp extra ofta. Kan vara shiny! ✨ Bonus: Dubbel XP när du utvecklar.",
-      "pokemon": [
-        {
-          "namn": "Bergmite",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": []
-    },
     {
       "id": "clone-special-raid-day-2026",
       "name": "Clone Special Raid Day",
@@ -940,13 +919,137 @@
       "typ": "event",
       "typRubrik": "Event",
       "link": "https://leekduck.com/events/gone-fishing-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-19-gone-fishing-2027/gone-fishing-2027.jpg",
       "start": "2027-01-19T10:00:00.000",
       "end": "2027-01-25T20:00:00.000",
       "region": "galler",
-      "sammanfattning": null,
-      "pokemon": [],
-      "bonusar": []
+      "sammanfattning": "Särskilda Pokémon dyker upp under eventet. Se listan.",
+      "pokemon": [
+        {
+          "namn": "Goldeen",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_118_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Magikarp",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_129_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Remoraid",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_223_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Finneon",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_456_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Slowpoke",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_079_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Shellder",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_090_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Staryu",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_120_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Gyarados",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_130_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Lapras",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_131_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Feraligatr",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_160_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Sharpedo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_319_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Wailmer",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_320_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Dewpider",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm751.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Arrokuda",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0846_000_mf_n_00000000_f_n.png",
+          "shiny": false
+        },
+        {
+          "namn": "Starmie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_121_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mantine",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_226_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Wailord",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_321_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Frillish",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_592_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mareanie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm747.icon.png",
+          "shiny": true
+        }
+      ],
+      "bonusar": [],
+      "pokemonRubrik": "Finns att fånga:",
+      "raids": [
+        {
+          "namn": "Tatsugiri (Curly)",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fCURLY.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tatsugiri (Droopy)",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fDROOPY.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Tatsugiri (Stretchy)",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm978.fSTRETCHY.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Pyukumuku",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm771.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Dondozo",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm977.icon.png",
+          "shiny": true
+        }
+      ]
     },
     {
       "id": "max-mondays-2027-01-25",
@@ -1093,6 +1196,21 @@
       "end": "2027-02-01T20:00:00.000",
       "region": "galler",
       "sammanfattning": null,
+      "pokemon": [],
+      "bonusar": []
+    },
+    {
+      "id": "go-pass-january-2027",
+      "name": "GO Pass: January",
+      "namn": "GO Pass: January",
+      "typ": "go-pass",
+      "typRubrik": "GO Pass",
+      "link": "https://leekduck.com/events/go-pass-january-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-05-go-pass-january-2027/go-pass-january-2027.jpg",
+      "start": "2027-01-05T10:00:00.000",
+      "end": "2027-02-02T10:00:00.000",
+      "region": "galler",
+      "sammanfattning": "Samla poäng och få belöningar hela månaden.",
       "pokemon": [],
       "bonusar": []
     },
