@@ -1,21 +1,6 @@
 {
-  "uppdaterad": "2026-12-20T10:17:03.367Z",
+  "uppdaterad": "2026-12-21T12:07:26.710Z",
   "events": [
-    {
-      "id": "clone-special-raid-day-2026",
-      "name": "Clone Special Raid Day",
-      "namn": "Raiddag: Clone Special",
-      "typ": "raid-day",
-      "typRubrik": "Raiddag",
-      "link": "https://leekduck.com/events/clone-special-raid-day-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg",
-      "start": "2026-12-19T00:00:00.000",
-      "end": "2026-12-19T23:59:00.000",
-      "region": "galler",
-      "sammanfattning": "Raiddag! Extra många raider hela dagen.",
-      "pokemon": [],
-      "bonusar": []
-    },
     {
       "id": "choose-your-path-daydream-destinations-2026-12-15",
       "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
