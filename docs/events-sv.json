@@ -1,21 +1,6 @@
 {
-  "uppdaterad": "2026-12-21T12:07:26.710Z",
+  "uppdaterad": "2026-12-22T11:53:31.524Z",
   "events": [
-    {
-      "id": "choose-your-path-daydream-destinations-2026-12-15",
-      "name": "Choose Your Path: Daydream Destinations (December 15, 2026)",
-      "namn": "Choose Your Path: Daydream Destinations",
-      "typ": "choose-your-path",
-      "typRubrik": "Välj din väg",
-      "link": "https://leekduck.com/events/choose-your-path-daydream-destinations-2026-12-15/",
-      "image": "https://cdn.leekduck.com/assets/img/events/choose-your-path-daydream-destinations-2026.jpg",
-      "start": "2026-12-15T10:00:00.000",
-      "end": "2026-12-21T20:00:00.000",
-      "region": "galler",
-      "sammanfattning": null,
-      "pokemon": [],
-      "bonusar": []
-    },
     {
       "id": "max-mondays-2026-12-21",
       "name": "Dynamax Alolan Sandshrew during Max Monday",
@@ -158,6 +143,21 @@
           "shiny": true
         },
         {
+          "namn": "Snorunt",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_361_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Snover",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_459_00.png",
+          "shiny": true
+        },
+        {
+          "namn": "Galarian Darumaka",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_554_31.png",
+          "shiny": true
+        },
+        {
           "namn": "Vanillite",
           "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_582_00.png",
           "shiny": true
@@ -168,13 +168,18 @@
           "shiny": true
         },
         {
+          "namn": "Bergmite",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
+          "shiny": true
+        },
+        {
           "namn": "Winter Attire Tangela",
-          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangela-temp.png",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm114.fWINTER_2026_01.icon.png",
           "shiny": true
         },
         {
           "namn": "Winter Attire Paldean Wooper",
-          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-paldean-wooper-temp.png",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm194.fPALDEA_WINTER_2026_01.icon.png",
           "shiny": true
         }
       ],
@@ -203,7 +208,7 @@
         },
         {
           "namn": "Winter Attire Tangrowth",
-          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-tangrowth-temp.png",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm465.fWINTER_2026_01.icon.png",
           "shiny": true
         },
         {
@@ -213,7 +218,12 @@
         },
         {
           "namn": "Winter Attire Clodsire",
-          "bild": "https://cdn.leekduck.com/assets/img/events/article-images/2026/2026-12-22-winter-holiday-2026/winter-attire-clodsire-temp.png",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm980.fWINTER_2026_01.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Mega Glalie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm362.fMEGA.icon.png",
           "shiny": true
         }
       ]
@@ -883,13 +893,13 @@
       "bonusar": []
     },
     {
-      "id": "max-battle-day-january-2027",
-      "name": "Max Battle Day",
-      "namn": "Max-stridsdag",
+      "id": "gigantamax-toxtricity-max-battle-day-2027",
+      "name": "Gigantamax Toxtricity Max Battle Day",
+      "namn": "Max-stridsdag: Gigantamax Toxtricity",
       "typ": "max-battles",
       "typRubrik": "Max-strider",
-      "link": "https://leekduck.com/events/max-battle-day-january-2027/",
-      "image": "https://cdn.leekduck.com/assets/img/events/events-default-img.jpg",
+      "link": "https://leekduck.com/events/gigantamax-toxtricity-max-battle-day-2027/",
+      "image": "https://cdn.leekduck.com/assets/img/events/article-images/2027/2027-01-23-gigantamax-toxtricity-max-battle-day-2027/gigantamax-toxtricity-max-battle-day.jpg",
       "start": "2027-01-23T14:00:00.000",
       "end": "2027-01-23T17:00:00.000",
       "region": "galler",
