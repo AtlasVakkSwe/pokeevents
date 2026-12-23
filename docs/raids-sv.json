@@ -1,5 +1,5 @@
 {
-  "uppdaterad": "2026-12-22T11:53:31.524Z",
+  "uppdaterad": "2026-12-23T11:42:08.182Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
@@ -30,18 +30,23 @@
       "rubrik": "3 stjärnor",
       "pokemon": [
         {
-          "namn": "Alolan Golem",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm76.fALOLA.icon.png",
+          "namn": "Sudowoodo wearing winter attire",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm185.fWINTER_2025.icon.png",
           "shiny": true
         },
         {
-          "namn": "Magneton",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm82.icon.png",
+          "namn": "Tangrowth wearing holiday attire",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm465.fWINTER_2026_01.icon.png",
           "shiny": true
         },
         {
-          "namn": "Alolan Marowak",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm105.fALOLA.icon.png",
+          "namn": "Charjabug wearing winter attire",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm737.fWINTER_2025.icon.png",
+          "shiny": true
+        },
+        {
+          "namn": "Clodsire wearing holiday attire",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm980.fWINTER_2026_01.icon.png",
           "shiny": true
         },
         {
@@ -65,23 +70,18 @@
       "rubrik": "1 stjärna",
       "pokemon": [
         {
-          "namn": "Hisuian Growlithe",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm58.fHISUIAN.icon.png",
+          "namn": "Dedenne wearing Holiday Attire",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.cWINTER_2024.icon.png",
           "shiny": true
         },
         {
-          "namn": "Bronzor",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm436.icon.png",
+          "namn": "Wooloo wearing Holiday Attire",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm831.cHOLIDAY_2024.icon.png",
           "shiny": true
         },
         {
-          "namn": "Helioptile",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm694.icon.png",
-          "shiny": true
-        },
-        {
-          "namn": "Dedenne",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm702.icon.png",
+          "namn": "Rolycoly",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm837.icon.png",
           "shiny": true
         },
         {
