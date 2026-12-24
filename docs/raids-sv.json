@@ -1,12 +1,12 @@
 {
-  "uppdaterad": "2026-12-23T11:42:08.182Z",
+  "uppdaterad": "2026-12-24T11:47:21.176Z",
   "grupper": [
     {
       "rubrik": "5 stjärnor",
       "pokemon": [
         {
-          "namn": "Ho-Oh",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm250.icon.png",
+          "namn": "Lugia",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm249.icon.png",
           "shiny": true
         },
         {
@@ -20,8 +20,8 @@
       "rubrik": "Mega",
       "pokemon": [
         {
-          "namn": "Mega Skarmory",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm227.fMEGA.icon.png",
+          "namn": "Mega Glalie",
+          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm362.fMEGA.icon.png",
           "shiny": true
         }
       ]

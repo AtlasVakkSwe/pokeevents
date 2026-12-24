@@ -1,63 +1,6 @@
 {
-  "uppdaterad": "2026-12-23T11:42:08.182Z",
+  "uppdaterad": "2026-12-24T11:47:21.176Z",
   "events": [
-    {
-      "id": "gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition",
-      "name": "Ultra League: Mega Edition and Holiday Cup: Great League Edition | Daydream Destinations",
-      "namn": "Ultra League: Mega Edition and Holiday Cup: Great League Edition",
-      "typ": "go-battle-league",
-      "typRubrik": "GO Battle League",
-      "link": "https://leekduck.com/events/gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-league-edition/",
-      "image": "https://cdn.leekduck.com/assets/img/events/go-battle-league-ultra-league-machamp-swampert.jpg",
-      "start": "2026-12-15T21:00:00.000Z",
-      "end": "2026-12-22T21:00:00.000Z",
-      "region": "galler",
-      "sammanfattning": "Nytt i GO Battle League (strider mot andra spelare).",
-      "pokemon": [],
-      "bonusar": []
-    },
-    {
-      "id": "ho-oh-in-5-star-raid-battles-december-2026",
-      "name": "Ho-Oh in 5-star Raid Battles",
-      "namn": "Ho-Oh i 5-stjärniga raider",
-      "typ": "raid-battles",
-      "typRubrik": "Raider",
-      "link": "https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/hooh.jpg",
-      "start": "2026-12-16T06:00:00.000",
-      "end": "2026-12-22T22:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Ho-Oh finns i raid. Kan vara shiny! ✨",
-      "pokemon": [
-        {
-          "namn": "Ho-Oh",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_250_00.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": []
-    },
-    {
-      "id": "mega-skarmory-in-mega-raids-december-2026",
-      "name": "Mega Skarmory in Mega Raids",
-      "namn": "Mega Skarmory i Mega-raider",
-      "typ": "raid-battles",
-      "typRubrik": "Raider",
-      "link": "https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/",
-      "image": "https://cdn.leekduck.com/assets/img/events/mega-default.jpg",
-      "start": "2026-12-16T06:00:00.000",
-      "end": "2026-12-22T22:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Mega Skarmory finns i raid. Kan vara shiny! ✨",
-      "pokemon": [
-        {
-          "namn": "Mega Skarmory",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/Mega%20Skarmory.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": []
-    },
     {
       "id": "raidhour20261223",
       "name": "Lugia Raid Hour",
