@@ -1,21 +1,6 @@
 {
-  "uppdaterad": "2026-12-24T11:47:21.176Z",
+  "uppdaterad": "2026-12-25T11:41:21.070Z",
   "events": [
-    {
-      "id": "raidhour20261223",
-      "name": "Lugia Raid Hour",
-      "namn": "Raidtimme: Lugia",
-      "typ": "raid-hour",
-      "typRubrik": "Raidtimme",
-      "link": "https://leekduck.com/events/raidhour20261223/",
-      "image": "https://cdn.leekduck.com/assets/img/events/raidhour.jpg",
-      "start": "2026-12-23T18:00:00.000",
-      "end": "2026-12-23T19:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Raidtimme! Extra många raider i en timme.",
-      "pokemon": [],
-      "bonusar": []
-    },
     {
       "id": "pokemonspotlighthour2026-12-24",
       "name": "Delibird Spotlight Hour",
