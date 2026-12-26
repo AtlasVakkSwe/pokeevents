@@ -1,35 +1,6 @@
 {
-  "hamtad": "2026-12-25T11:41:21.070Z",
+  "hamtad": "2026-12-26T11:10:02.106Z",
   "events": [
-    {
-      "eventID": "pokemonspotlighthour2026-12-24",
-      "name": "Delibird Spotlight Hour",
-      "eventType": "pokemon-spotlight-hour",
-      "heading": "Pokémon Spotlight Hour",
-      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-12-24T18:00:00.000",
-      "end": "2026-12-24T19:00:00.000",
-      "extraData": {
-        "spotlight": {
-          "name": "Delibird",
-          "canBeShiny": true,
-          "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-          "bonus": "2× Catch XP",
-          "list": [
-            {
-              "name": "Delibird",
-              "canBeShiny": true,
-              "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png"
-            }
-          ]
-        },
-        "generic": {
-          "hasSpawns": true,
-          "hasFieldResearchTasks": false
-        }
-      }
-    },
     {
       "eventID": "chingling-hatch-day-2026",
       "name": "Chingling Hatch Day",

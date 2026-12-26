@@ -1,27 +1,6 @@
 {
-  "uppdaterad": "2026-12-25T11:41:21.070Z",
+  "uppdaterad": "2026-12-26T11:10:02.106Z",
   "events": [
-    {
-      "id": "pokemonspotlighthour2026-12-24",
-      "name": "Delibird Spotlight Hour",
-      "namn": "Rampljustimme: Delibird",
-      "typ": "pokemon-spotlight-hour",
-      "typRubrik": "Rampljustimme",
-      "link": "https://leekduck.com/events/pokemonspotlighthour2026-12-24/",
-      "image": "https://cdn.leekduck.com/assets/img/events/pokemonspotlighthour.jpg",
-      "start": "2026-12-24T18:00:00.000",
-      "end": "2026-12-24T19:00:00.000",
-      "region": "galler",
-      "sammanfattning": "Delibird dyker upp extra ofta. Kan vara shiny! ✨ Bonus: Dubbel XP när du fångar.",
-      "pokemon": [
-        {
-          "namn": "Delibird",
-          "bild": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
-          "shiny": true
-        }
-      ],
-      "bonusar": []
-    },
     {
       "id": "chingling-hatch-day-2026",
       "name": "Chingling Hatch Day",
